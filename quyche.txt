@@ -195,23 +195,23 @@ Từ khóa: ngành đào tạo, mã ngành, giảm học phí, ưu đãi học p
 1. Khi sinh viên hỏi về một ngành bất kỳ, hãy trả lời rõ: Tên ngành, Mã ngành, Trạng thái giảm học phí (GIẢM 70% hoặc KHÔNG GIẢM) và đính kèm Link giới thiệu.
 2. Khi sinh viên hỏi "Ngành nào được giảm học phí?", hãy liệt kê chính xác danh sách 12 ngành mục A bên dưới.
 
-### A. NHÓM 12 NGÀNH CAO ĐẲNG ĐƯỢC GIẢM 70% HỌC PHÍ
+### A. NHÓM 10 NGÀNH CAO ĐẲNG ĐƯỢC GIẢM 70% HỌC PHÍ
 Định dạng: Mã ngành | Tên ngành | Ưu đãi | Link giới thiệu | Ghi chú
 - 510201 | Công nghệ kỹ thuật cơ khí | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-khi.html | Phụ lục I & II
 - 510212 | Công nghệ chế tạo máy | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-che-tao-may.html | Phụ lục I
 - 510205 | Công nghệ kỹ thuật ô tô | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-o-to.html | Phụ lục I
 - 510206 | Công nghệ kỹ thuật nhiệt | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-nhiet.html | Phụ lục I
 - 510301 | Công nghệ kỹ thuật điện, điện tử | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-dien-dien-tu.html | Phụ lục I
-- 510312 | Công nghệ kỹ thuật điện tử, truyền thông | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cnkt-dien-tu-truyen-thong.html | Phụ lục II (khó tuyển sinh)
 - 520227 | Điện công nghiệp | GIẢM 70% | https://tuyensinh.hitc.edu.vn/dien-cong-nghiep.html | Phụ lục I
 - 520205 | Kỹ thuật máy lạnh và điều hòa không khí | GIẢM 70% | https://tuyensinh.hitc.edu.vn/ky-thuat-may-lanh-va-dieu-hoa-khong-khi.html | Phụ lục I
 - 540101 | Công nghệ thực phẩm | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-thuc-pham.html | Phụ lục I & II
 - 540204 | Công nghệ may | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-may.html | Phụ lục I
 - 810103 | Hướng dẫn du lịch | GIẢM 70% | https://tuyensinh.hitc.edu.vn/huong-dan-du-lich.html | Phụ lục I
-- 810202 | Quản trị nhà hàng và dịch vụ ăn uống | GIẢM 70% | https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html | Phụ lục II (khó tuyển sinh)
 
-### B. NHÓM 17 NGÀNH CAO ĐẲNG KHÔNG GIẢM HỌC PHÍ
+### B. NHÓM 19 NGÀNH CAO ĐẲNG KHÔNG GIẢM HỌC PHÍ
 Định dạng: Mã ngành | Tên ngành | Ưu đãi | Link giới thiệu | Ghi chú
+- 510312 | Công nghệ kỹ thuật điện tử, truyền thông |KHÔNG GIẢM| https://tuyensinh.hitc.edu.vn/cnkt-dien-tu-truyen-thong.html | Phụ lục II (khó tuyển sinh)
+- 810202 | Quản trị nhà hàng và dịch vụ ăn uống |KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html | Phụ lục II (khó tuyển sinh)
 - 210403 | Thiết kế đồ họa | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/thiet-ke-do-hoa.html |
 - 210404 | Thiết kế thời trang | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/thiet-ke-thoi-trang.html |
 - 220201 | Ngôn ngữ Anh | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/tieng-anh.html |
