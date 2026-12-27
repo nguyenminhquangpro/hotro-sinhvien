@@ -210,8 +210,8 @@ Từ khóa: ngành đào tạo, mã ngành, giảm học phí, ưu đãi học p
 
 ### B. NHÓM 19 NGÀNH CAO ĐẲNG KHÔNG GIẢM HỌC PHÍ
 Định dạng: Mã ngành | Tên ngành | Ưu đãi | Link giới thiệu | Ghi chú
-- 510312 | Công nghệ kỹ thuật điện tử, truyền thông |KHÔNG GIẢM| https://tuyensinh.hitc.edu.vn/cnkt-dien-tu-truyen-thong.html | Phụ lục II (khó tuyển sinh)
-- 810202 | Quản trị nhà hàng và dịch vụ ăn uống |KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html | Phụ lục II (khó tuyển sinh)
+- 510312 | Công nghệ kỹ thuật điện tử, truyền thông |Chưa có thông tin giảm học phí| https://tuyensinh.hitc.edu.vn/cnkt-dien-tu-truyen-thong.html | Phụ lục II (khó tuyển sinh)
+- 810202 | Quản trị nhà hàng và dịch vụ ăn uống |Chưa có thông tin giảm học phí| https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html | Phụ lục II (khó tuyển sinh)
 - 210403 | Thiết kế đồ họa | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/thiet-ke-do-hoa.html |
 - 210404 | Thiết kế thời trang | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/thiet-ke-thoi-trang.html |
 - 220201 | Ngôn ngữ Anh | KHÔNG GIẢM | https://tuyensinh.hitc.edu.vn/tieng-anh.html |
