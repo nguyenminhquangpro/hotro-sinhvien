@@ -1,49 +1,7 @@
 <!doctype html>
 <html lang="vi">
 
-<head>\n<style id="gs-compact-layout">
-/* Embedded mode: bounded app viewport, independent of a tall Sites iframe. */
-html.gs-embed { --embed-height: 580px; }
-html.gs-embed, html.gs-embed body {
-  margin:0; padding:0; height:auto; min-height:0;
-  overflow:visible; background:transparent;
-}
-html.gs-embed .shell {
-  position:relative; width:100%; height:var(--embed-height);
-  height:min(var(--embed-height), 100dvh);
-  min-height:0; overflow:hidden;
-}
-html.gs-embed .layout, html.gs-embed .main,
-html.gs-embed .panel { min-height:0; min-width:0; }
-html.gs-embed .chat {
-  flex:1 1 0; min-height:0; overflow-y:auto;
-  overscroll-behavior-y:contain; scroll-behavior:auto;
-  padding:14px max(16px,calc((100% - var(--chat-max))/2)) 14px;
-}
-html.gs-embed .welcome { margin:0 auto; padding:20px 24px; flex-shrink:0; }
-html.gs-embed .welcome-desc { margin:0 0 12px; }
-html.gs-embed .suggest-card { padding:11px 14px; }
-html.gs-embed .compose { flex:none; }
-html.gs-embed .modal-backdrop { position:absolute; inset:0; overflow:auto; }
-html.gs-embed .toast { position:absolute; bottom:16px; }
-html.gs-embed .more-menu { max-height: min(420px, 65vh); overflow-y:auto; }
-@media(max-width:800px) {
-  html.gs-embed { --embed-height: 600px; }
-  html.gs-embed .chat { padding:10px 12px; gap:10px; }
-  html.gs-embed .welcome { margin:0; padding:6px 2px; }
-  html.gs-embed .suggest-card { padding:10px 8px; }
-  html.gs-embed .bar textarea, html.gs-embed .feedback input,
-  html.gs-embed .feedback textarea { font-size:16px; }
-}
-</style>
-<script>
-(function(){
-  var embedded=false;
-  try { embedded=window.self!==window.top; } catch(e) { embedded=true; }
-  if(embedded) document.documentElement.classList.add('gs-embed');
-})();
-</script>
-
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Cổng hỗ trợ sinh viên HITC</title>
@@ -965,6 +923,28 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   .compose-foot{display:none}
 }
 </style>
+<style id="sites-layout-v2">
+html.gs-embed, html.gs-embed body { margin:0; padding:0; height:auto; min-height:0; overflow:hidden; }
+html.gs-embed .shell { position:relative; width:100%; height:580px; max-height:100vh; min-height:0; overflow:hidden; display:flex; flex-direction:column; }
+html.gs-embed .top, html.gs-embed .compose { flex:0 0 auto; }
+html.gs-embed .layout, html.gs-embed .main, html.gs-embed .panel { min-height:0; min-width:0; }
+html.gs-embed .chat { flex:1 1 0; min-height:0; overflow-y:auto; scroll-behavior:auto; padding:12px 16px; }
+html.gs-embed .welcome { margin:8px auto; flex-shrink:0; padding:16px 20px; }
+html.gs-embed .welcome-desc { margin-bottom:10px; }
+html.gs-embed .suggest-card { padding:10px 12px; }
+html.gs-embed .modal-backdrop { position:absolute; inset:0; overflow-y:auto; }
+html.gs-embed .toast { position:absolute; }
+@media(max-width:800px){
+ html.gs-embed .shell { height:560px; }
+ html.gs-embed .chat { padding:10px 12px; }
+ html.gs-embed .welcome { margin:4px 0; padding:6px 2px; }
+ html.gs-embed .suggest-card { padding:8px 10px; }
+ html.gs-embed .bar textarea { font-size:16px; }
+}
+</style>
+<script>
+(function(){try { if(window.self!==window.top) document.documentElement.classList.add('gs-embed'); } catch(e){ document.documentElement.classList.add('gs-embed'); }})();
+</script>
 </head>
 <body>
 <div class="shell">
