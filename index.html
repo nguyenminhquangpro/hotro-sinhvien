@@ -1,5 +1,173 @@
 <!doctype html>
 <html lang="vi">
+
+<style id="gs-embed-fix">
+html.gs-embed,
+html.gs-embed body{
+  width:100% !important;
+  height:100% !important;
+  margin:0 !important;
+  padding:0 !important;
+  overflow:hidden !important;
+  overscroll-behavior:none !important;
+  background:transparent !important;
+}
+html.gs-embed{
+  --gs-h:min(100vh, 580px);
+}
+@media (max-width:800px){
+  html.gs-embed{
+    --gs-h:min(100vh, 620px);
+  }
+}
+html.gs-embed .shell{
+  position:fixed !important;
+  top:0 !important;
+  left:0 !important;
+  right:0 !important;
+  bottom:auto !important;
+  width:100% !important;
+  height:var(--gs-h) !important;
+  max-height:100vh !important;
+  min-height:0 !important;
+  display:flex !important;
+  flex-direction:column !important;
+  overflow:hidden !important;
+  background:var(--bg) !important;
+  border-bottom:1px solid var(--line);
+  box-shadow:0 4px 16px rgba(15,45,89,.08);
+  isolation:isolate;
+}
+html.gs-embed .top{
+  position:relative !important;
+  z-index:30 !important;
+  flex:none !important;
+}
+html.gs-embed .layout,
+html.gs-embed .main,
+html.gs-embed .panel,
+html.gs-embed .chat-stage{
+  min-height:0 !important;
+  min-width:0 !important;
+}
+html.gs-embed .chat{
+  flex:1 1 auto !important;
+  min-height:0 !important;
+  overflow-y:auto !important;
+  overscroll-behavior-y:contain !important;
+  padding:14px max(24px,calc((100% - var(--chat-max))/2)) 16px !important;
+  scroll-behavior:auto !important;
+  -webkit-overflow-scrolling:touch;
+}
+html.gs-embed .welcome{
+  margin:10px auto 14px !important;
+  padding:20px 24px !important;
+  flex-shrink:0 !important;
+}
+html.gs-embed .welcome-desc{
+  margin:0 0 14px !important;
+}
+html.gs-embed .suggest-card{
+  padding:12px 14px !important;
+}
+html.gs-embed .compose{
+  flex:none !important;
+}
+html.gs-embed .chat-stage > .scroll-btn{
+  bottom:14px !important;
+}
+html.gs-embed .more-menu{
+  max-height:calc(var(--gs-h) - 66px) !important;
+  overflow-y:auto !important;
+  overscroll-behavior:contain !important;
+}
+html.gs-embed .feedback-wrap{
+  overflow-y:auto !important;
+  overscroll-behavior-y:contain !important;
+  -webkit-overflow-scrolling:touch;
+}
+html.gs-embed .modal-backdrop{
+  position:fixed !important;
+  top:0 !important;
+  left:0 !important;
+  right:0 !important;
+  bottom:auto !important;
+  height:var(--gs-h) !important;
+  overflow-y:auto !important;
+  overscroll-behavior:contain !important;
+}
+html.gs-embed .toast{
+  position:fixed !important;
+  left:50% !important;
+  top:calc(var(--gs-h) - 74px) !important;
+  bottom:auto !important;
+  max-width:calc(100% - 28px) !important;
+}
+@media (max-width:800px){
+  html.gs-embed .top{
+    padding:max(8px,env(safe-area-inset-top)) 12px 8px !important;
+  }
+  html.gs-embed .chat{
+    padding:10px 12px 14px !important;
+    gap:10px !important;
+  }
+  html.gs-embed .welcome{
+    margin:4px 0 10px !important;
+    padding:6px 2px !important;
+  }
+  html.gs-embed .suggest-card{
+    padding:10px 12px !important;
+  }
+  html.gs-embed .feedback input,
+  html.gs-embed .feedback textarea,
+  html.gs-embed .bar textarea{
+    font-size:16px !important;
+  }
+}
+@media (max-height:520px){
+  html.gs-embed .welcome{
+    margin:2px auto 8px !important;
+    padding:8px 12px !important;
+  }
+  html.gs-embed .welcome-desc{
+    margin:0 0 8px !important;
+  }
+  html.gs-embed .suggest-card{
+    padding:8px 10px !important;
+  }
+}
+</style>
+<script>
+(function(){
+  var embedded=false;
+  try{embedded=(window.self!==window.top);}catch(e){embedded=true;}
+  if(!embedded)return;
+  var root=document.documentElement;
+  root.classList.add("gs-embed");
+
+  function syncKeyboard(){
+    var active=document.activeElement;
+    var typing=Boolean(active&&/^(INPUT|TEXTAREA)$/.test(active.tagName));
+    var isMobile=window.innerWidth<=800;
+    var vv=window.visualViewport;
+    if(isMobile&&typing&&vv&&vv.height>180){
+      root.style.setProperty("--gs-h",Math.round(Math.min(vv.height,620))+"px");
+    }else{
+      root.style.removeProperty("--gs-h");
+    }
+    if(window.scrollY!==0||window.scrollX!==0)window.scrollTo(0,0);
+  }
+  window.addEventListener("resize",syncKeyboard,{passive:true});
+  window.addEventListener("scroll",function(){if(window.scrollY!==0||window.scrollX!==0)window.scrollTo(0,0);},{passive:true});
+  if(window.visualViewport){
+    window.visualViewport.addEventListener("resize",syncKeyboard,{passive:true});
+    window.visualViewport.addEventListener("scroll",function(){if(window.scrollY!==0||window.scrollX!==0)window.scrollTo(0,0);},{passive:true});
+  }
+  document.addEventListener("focusin",function(){setTimeout(syncKeyboard,80);});
+  document.addEventListener("focusout",function(){setTimeout(syncKeyboard,80);});
+})();
+</script>
+  
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
