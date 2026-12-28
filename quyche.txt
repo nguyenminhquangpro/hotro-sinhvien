@@ -372,14 +372,47 @@ Từ khóa: quy chế đào tạo, 1136, giờ học, tiết học, thời gian 
 * Miễn trừ môn học (chung):
 - Được miễn học/thi nếu đã tốt nghiệp trình độ tương đương trở lên (Chính trị, Ngoại ngữ, Tin học) hoặc có chứng chỉ/giải thưởng theo quy định (GDQP-AN, GDTC, Tin học CB, Ngoại ngữ theo QĐ 1982).
 
-* Kiểm tra, Thi, Học lại & Cách tính điểm:
-- Số bài kiểm tra: 1 tín chỉ = 1 bài thường xuyên (hệ số 1, <=30 phút); mỗi môn ít nhất 1 bài định kỳ (hệ số 2, 45–60 phút). Không bảo lưu/phúc khảo điểm TB kiểm tra.
-- Điều kiện dự thi kết thúc môn: Tham dự >= 80% thời lượng học. Báo lịch thi trước >= 2 tuần (HK chính) / >= 1 tuần (HK hè). Vắng không phép = 0 điểm.
-- Công bố điểm thi: Vấn đáp/thực hành/bảo vệ (ngay sau khi chấm); hình thức khác (muộn nhất 10 ngày làm việc).
-- Công thức điểm môn học: Điểm TB kiểm tra * 0,4 + Điểm thi kết thúc * 0,6 (thang 10, đạt >= 5,0).
-- Điểm TB chung (TBC): $A = \frac{\sum_{i=1}^{n} a_i \times n_i}{\sum_{i=1}^{n} n_i}$ (làm tròn 2 chữ số thập phân). GDTC và GDQP-AN là môn điều kiện, KHÔNG tính vào TBC nhưng bắt buộc để tốt nghiệp.
-- Xét học bổng/khen thưởng: tính điểm thi lần 1. Xét cảnh báo/buộc thôi học: tính lần thi cao nhất.
-- Học lại: Không đủ điều kiện dự thi, điểm chưa đạt (<5,0), hoặc muốn cải thiện điểm. Không được bảo lưu điểm cũ khi học lại.
+# QUY ĐỊNH VỀ KIỂM TRA, THI, HỌC LẠI VÀ CÁCH TÍNH ĐIỂM
+
+## 1. Quy định về kiểm tra
+- Số lượng bài kiểm tra:
+  + Bài kiểm tra thường xuyên (hệ số 1, thời lượng <= 30 phút): 1 bài cho mỗi tín chỉ.
+  + Bài kiểm tra định kỳ (hệ số 2, thời lượng 45–60 phút): Ít nhất 1 bài cho mỗi môn học.
+- Bảo lưu và phúc khảo: KHÔNG bảo lưu và KHÔNG phúc khảo điểm trung bình kiểm tra.
+
+## 2. Điều kiện dự thi và công bố điểm thi kết thúc học phần
+- Điều kiện dự thi: Sinh viên phải tham dự >= 80% thời lượng học của học phần.
+- Thông báo lịch thi:
+  + Học kỳ chính: Thông báo trước ít nhất 2 tuần.
+  + Học kỳ hè: Thông báo trước ít nhất 1 tuần.
+- Vắng thi không phép: Bị tính 0 điểm.
+- Thời gian công bố điểm thi:
+  + Hình thức vấn đáp, thực hành, bảo vệ: Công bố ngay sau khi chấm.
+  + Các hình thức thi khác: Công bố muộn nhất 10 ngày làm việc.
+
+## 3. Công thức tính điểm học phần (thang điểm 10)
+- Công thức: Điểm học phần = (Điểm trung bình kiểm tra × 0,4) + (Điểm thi kết thúc × 0,6).
+- Điều kiện đạt: Điểm học phần >= 5,0.
+
+## 4. Công thức tính điểm trung bình chung (TBC)
+- Công thức: A = (Tổng của [a_i × n_i]) / (Tổng của n_i)
+  Trong đó:
+  + A: Điểm trung bình chung (làm tròn đến 2 chữ số thập phân).
+  + a_i: Điểm học phần thứ i.
+  + n_i: Số tín chỉ của học phần thứ i.
+  + n: Tổng số học phần.
+- Quy định môn điều kiện: Giáo dục thể chất (GDTC) và Giáo dục quốc phòng - An ninh (GDQP-AN) là hai môn điều kiện. Điểm của hai môn này KHÔNG được tính vào điểm TBC, nhưng sinh viên BẮT BUỘC phải đạt để đủ điều kiện xét tốt nghiệp.
+
+## 5. Quy định lấy điểm thi khi xét học bổng, khen thưởng và kỷ luật học vụ
+- Xét học bổng và khen thưởng: CHỈ tính điểm thi lần 1.
+- Xét cảnh báo học tập và buộc thôi học: Tính điểm của lần thi cao nhất.
+
+## 6. Quy định về học lại
+- Đối tượng phải/được học lại:
+  + Sinh viên không đủ điều kiện dự thi kết thúc học phần.
+  + Sinh viên có điểm học phần chưa đạt (< 5,0).
+  + Sinh viên đã đạt nhưng muốn học lại để cải thiện điểm.
+- Nguyên tắc điểm số: Khi đã đăng ký học lại, sinh viên KHÔNG được bảo lưu điểm cũ của học phần đó.
 
 * Xếp loại, Cảnh báo học tập & Buộc thôi học:
 - Thang xếp loại (điểm môn học, HK, tốt nghiệp): Xuất sắc (9,0–10,0) | Giỏi (8,0–8,99) | Khá (7,0–7,99) | Trung bình (5,0–6,99) | Yếu (<5,0 - không đạt).
