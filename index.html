@@ -13,22 +13,17 @@ html.gs-embed body{
   background:transparent !important;
 }
 html.gs-embed{
-  --gs-h:min(100vh, 580px);
-}
-@media (max-width:800px){
-  html.gs-embed{
-    --gs-h:min(100vh, 620px);
-  }
+  --gs-h:100%;
 }
 html.gs-embed .shell{
   position:fixed !important;
   top:0 !important;
   left:0 !important;
   right:0 !important;
-  bottom:auto !important;
+  bottom:0 !important;
   width:100% !important;
   height:var(--gs-h) !important;
-  max-height:100vh !important;
+  max-height:100% !important;
   min-height:0 !important;
   display:flex !important;
   flex-direction:column !important;
@@ -77,7 +72,7 @@ html.gs-embed .chat-stage > .scroll-btn{
   bottom:14px !important;
 }
 html.gs-embed .more-menu{
-  max-height:calc(var(--gs-h) - 66px) !important;
+  max-height:calc(100% - 66px) !important;
   overflow-y:auto !important;
   overscroll-behavior:contain !important;
 }
@@ -88,19 +83,16 @@ html.gs-embed .feedback-wrap{
 }
 html.gs-embed .modal-backdrop{
   position:fixed !important;
-  top:0 !important;
-  left:0 !important;
-  right:0 !important;
-  bottom:auto !important;
-  height:var(--gs-h) !important;
+  inset:0 !important;
+  height:100% !important;
   overflow-y:auto !important;
   overscroll-behavior:contain !important;
 }
 html.gs-embed .toast{
   position:fixed !important;
   left:50% !important;
-  top:calc(var(--gs-h) - 74px) !important;
-  bottom:auto !important;
+  bottom:74px !important;
+  top:auto !important;
   max-width:calc(100% - 28px) !important;
 }
 @media (max-width:800px){
@@ -151,9 +143,9 @@ html.gs-embed .toast{
     var isMobile=window.innerWidth<=800;
     var vv=window.visualViewport;
     if(isMobile&&typing&&vv&&vv.height>180){
-      root.style.setProperty("--gs-h",Math.round(Math.min(vv.height,620))+"px");
+      root.style.setProperty("--gs-h",Math.round(vv.height)+"px");
     }else{
-      root.style.removeProperty("--gs-h");
+      root.style.setProperty("--gs-h","100%");
     }
     if(window.scrollY!==0||window.scrollX!==0)window.scrollTo(0,0);
   }
