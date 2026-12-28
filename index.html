@@ -1216,6 +1216,10 @@ $("themeToggle").onclick=()=>{
   try{localStorage.setItem(THEME_KEY,next);}catch{}
   renderThemeIcon();
 
+
+  showToast(next==="dark"?"Đã bật chế độ tối":"Đã bật chế độ sáng");
+};
+renderThemeIcon();
 const FONT_KEY="hitc_font_scale_v1";
 const FONT_STEPS=[90,100,110,120,130];
 let fontScale=100;
@@ -1244,10 +1248,6 @@ $("fontInc").onclick=e=>{
   if(i<FONT_STEPS.length-1){fontScale=FONT_STEPS[i+1];try{localStorage.setItem(FONT_KEY,String(fontScale));}catch{}applyFontScale();showToast("Cỡ chữ: "+fontScale+"%");}
 };
 applyFontScale();
-  showToast(next==="dark"?"Đã bật chế độ tối":"Đã bật chế độ sáng");
-};
-renderThemeIcon();
-
 function saveHistory(){
   try{localStorage.setItem(STORAGE_KEY,JSON.stringify(history));}catch{}
 }
