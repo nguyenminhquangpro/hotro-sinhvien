@@ -1,165 +1,49 @@
 <!doctype html>
 <html lang="vi">
 
-<style id="gs-embed-fix">
-html.gs-embed,
-html.gs-embed body{
-  width:100% !important;
-  height:100% !important;
-  margin:0 !important;
-  padding:0 !important;
-  overflow:hidden !important;
-  overscroll-behavior:none !important;
-  background:transparent !important;
+<head>\n<style id="gs-compact-layout">
+/* Embedded mode: bounded app viewport, independent of a tall Sites iframe. */
+html.gs-embed { --embed-height: 580px; }
+html.gs-embed, html.gs-embed body {
+  margin:0; padding:0; height:auto; min-height:0;
+  overflow:visible; background:transparent;
 }
-html.gs-embed{
-  --gs-h:100%;
+html.gs-embed .shell {
+  position:relative; width:100%; height:var(--embed-height);
+  height:min(var(--embed-height), 100dvh);
+  min-height:0; overflow:hidden;
 }
-html.gs-embed .shell{
-  position:fixed !important;
-  top:0 !important;
-  left:0 !important;
-  right:0 !important;
-  bottom:0 !important;
-  width:100% !important;
-  height:var(--gs-h) !important;
-  max-height:100% !important;
-  min-height:0 !important;
-  display:flex !important;
-  flex-direction:column !important;
-  overflow:hidden !important;
-  background:var(--bg) !important;
-
-  isolation:isolate;
+html.gs-embed .layout, html.gs-embed .main,
+html.gs-embed .panel { min-height:0; min-width:0; }
+html.gs-embed .chat {
+  flex:1 1 0; min-height:0; overflow-y:auto;
+  overscroll-behavior-y:contain; scroll-behavior:auto;
+  padding:14px max(16px,calc((100% - var(--chat-max))/2)) 14px;
 }
-html.gs-embed .top{
-  position:relative !important;
-  z-index:30 !important;
-  flex:none !important;
-}
-html.gs-embed .layout,
-html.gs-embed .main,
-html.gs-embed .panel,
-html.gs-embed .chat-stage{
-  min-height:0 !important;
-  min-width:0 !important;
-}
-html.gs-embed .chat{
-  flex:1 1 auto !important;
-  min-height:0 !important;
-  overflow-y:auto !important;
-  overscroll-behavior-y:contain !important;
-  padding:14px max(24px,calc((100% - var(--chat-max))/2)) 16px !important;
-  scroll-behavior:auto !important;
-  -webkit-overflow-scrolling:touch;
-}
-html.gs-embed .welcome{
-  margin:10px auto 14px !important;
-  padding:20px 24px !important;
-  flex-shrink:0 !important;
-}
-html.gs-embed .welcome-desc{
-  margin:0 0 14px !important;
-}
-html.gs-embed .suggest-card{
-  padding:12px 14px !important;
-}
-html.gs-embed .compose{
-  flex:none !important;
-}
-html.gs-embed .chat-stage > .scroll-btn{
-  bottom:14px !important;
-}
-html.gs-embed .more-menu{
-  max-height:calc(100% - 66px) !important;
-  overflow-y:auto !important;
-  overscroll-behavior:contain !important;
-}
-html.gs-embed .feedback-wrap{
-  overflow-y:auto !important;
-  overscroll-behavior-y:contain !important;
-  -webkit-overflow-scrolling:touch;
-}
-html.gs-embed .modal-backdrop{
-  position:fixed !important;
-  inset:0 !important;
-  height:100% !important;
-  overflow-y:auto !important;
-  overscroll-behavior:contain !important;
-}
-html.gs-embed .toast{
-  position:fixed !important;
-  left:50% !important;
-  bottom:74px !important;
-  top:auto !important;
-  max-width:calc(100% - 28px) !important;
-}
-@media (max-width:800px){
-  html.gs-embed .top{
-    padding:max(8px,env(safe-area-inset-top)) 12px 8px !important;
-  }
-  html.gs-embed .chat{
-    padding:10px 12px 14px !important;
-    gap:10px !important;
-  }
-  html.gs-embed .welcome{
-    margin:4px 0 10px !important;
-    padding:6px 2px !important;
-  }
-  html.gs-embed .suggest-card{
-    padding:10px 12px !important;
-  }
-  html.gs-embed .feedback input,
-  html.gs-embed .feedback textarea,
-  html.gs-embed .bar textarea{
-    font-size:16px !important;
-  }
-}
-@media (max-height:520px){
-  html.gs-embed .welcome{
-    margin:2px auto 8px !important;
-    padding:8px 12px !important;
-  }
-  html.gs-embed .welcome-desc{
-    margin:0 0 8px !important;
-  }
-  html.gs-embed .suggest-card{
-    padding:8px 10px !important;
-  }
+html.gs-embed .welcome { margin:0 auto; padding:20px 24px; flex-shrink:0; }
+html.gs-embed .welcome-desc { margin:0 0 12px; }
+html.gs-embed .suggest-card { padding:11px 14px; }
+html.gs-embed .compose { flex:none; }
+html.gs-embed .modal-backdrop { position:absolute; inset:0; overflow:auto; }
+html.gs-embed .toast { position:absolute; bottom:16px; }
+html.gs-embed .more-menu { max-height: min(420px, 65vh); overflow-y:auto; }
+@media(max-width:800px) {
+  html.gs-embed { --embed-height: 600px; }
+  html.gs-embed .chat { padding:10px 12px; gap:10px; }
+  html.gs-embed .welcome { margin:0; padding:6px 2px; }
+  html.gs-embed .suggest-card { padding:10px 8px; }
+  html.gs-embed .bar textarea, html.gs-embed .feedback input,
+  html.gs-embed .feedback textarea { font-size:16px; }
 }
 </style>
 <script>
 (function(){
   var embedded=false;
-  try{embedded=(window.self!==window.top);}catch(e){embedded=true;}
-  if(!embedded)return;
-  var root=document.documentElement;
-  root.classList.add("gs-embed");
-
-  function syncKeyboard(){
-    var active=document.activeElement;
-    var typing=Boolean(active&&/^(INPUT|TEXTAREA)$/.test(active.tagName));
-    var isMobile=window.innerWidth<=800;
-    var vv=window.visualViewport;
-    if(isMobile&&typing&&vv&&vv.height>180){
-      root.style.setProperty("--gs-h",Math.round(vv.height)+"px");
-    }else{
-      root.style.setProperty("--gs-h","100%");
-    }
-    if(window.scrollY!==0||window.scrollX!==0)window.scrollTo(0,0);
-  }
-  window.addEventListener("resize",syncKeyboard,{passive:true});
-  window.addEventListener("scroll",function(){if(window.scrollY!==0||window.scrollX!==0)window.scrollTo(0,0);},{passive:true});
-  if(window.visualViewport){
-    window.visualViewport.addEventListener("resize",syncKeyboard,{passive:true});
-    window.visualViewport.addEventListener("scroll",function(){if(window.scrollY!==0||window.scrollX!==0)window.scrollTo(0,0);},{passive:true});
-  }
-  document.addEventListener("focusin",function(){setTimeout(syncKeyboard,80);});
-  document.addEventListener("focusout",function(){setTimeout(syncKeyboard,80);});
+  try { embedded=window.self!==window.top; } catch(e) { embedded=true; }
+  if(embedded) document.documentElement.classList.add('gs-embed');
 })();
 </script>
-  
-<head>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Cổng hỗ trợ sinh viên HITC</title>
@@ -739,6 +623,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   background:var(--surface);
   border-top:1px solid var(--line);
 }
+
 .micstatus{font-size:12.5px;color:var(--danger);font-weight:600;margin-bottom:5px}
 .micstatus:empty{display:none;margin:0}
 
@@ -1057,7 +942,12 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   .msg-row .msg-avatar{display:none}
   .msg{padding:12px 14px;font-size:var(--msg-fs);line-height:1.62;border-radius:15px}
   .scroll-btn{right:14px;bottom:72px;width:34px;height:34px}
-.compose{padding:7px 10px max(10px,env(safe-area-inset-bottom))}
+.compose{
+  flex:none;
+  padding:10px max(24px,calc((100% - var(--chat-max))/2)) max(14px,env(safe-area-inset-bottom));
+  background:var(--surface);
+  border-top:1px solid var(--line);
+}
   .bar{padding:4px 5px;gap:5px;border-radius:14px}
   .bar textarea{font-size:16px;min-height:38px;padding:6px}
   .action{width:36px;height:36px;min-width:36px;min-height:36px;padding:0;border-radius:10px}
