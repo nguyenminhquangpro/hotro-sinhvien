@@ -1,6 +1,6 @@
 # CSDL TƯ VẤN SINH VIÊN - TRƯỜNG CĐ CÔNG THƯƠNG TP.HCM (HITC)
 # Nguồn: Quy chế nhà trường, QĐ 3707, 76, 330, 924, 925, 1050, 1136; NĐ 238/2025/NĐ-CP; TT 77/2026 & TT 117/2026/TT-BGDĐT.
-# LƯU Ý CHO AI: HITC CHỈ đào tạo trình độ CAO ĐẲNG (29 ngành chính quy). KHÔNG đào tạo Trung cấp hay Sơ cấp.
+# LƯU Ý CHO AI: HITC CHỈ đào tạo trình độ CAO ĐẲNG (29 ngành chính quy). 
 
 ---
 ## KHỐI 1: THÔNG TIN CHUNG, LỊCH SỬ & CƠ SỞ VẬT CHẤT
