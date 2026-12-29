@@ -64,102 +64,110 @@ Từ khóa: miễn giảm học phí, chính sách học phí, nghị định 23
 Từ khóa: 29 ngành, mã ngành, ngành nào giảm học phí, ngành nào miễn học phí, học gì, ra làm gì, việc làm, tuyensinh.hitc.edu.vn.
 Trang chủ TS: https://tuyensinh.hitc.edu.vn/ | Khối ngành: https://tuyensinh.hitc.edu.vn/khoi-nganh
 Cấu trúc mã ngành CĐ: 06 chữ số (2 đầu: lĩnh vực; 2 giữa: nhóm ngành; 2 cuối: ngành/nghề).
-* Quy tắc AI: Trả lời rõ Tên ngành, Mã ngành, Mức ưu đãi (MIỄN 100% / GIẢM 70% / KHÔNG GIẢM theo ngành), Link, và tóm tắt Học gì / Ra làm gì / Nơi làm việc. Nhóm 3 nhắc SV đối chiếu thêm diện cá nhân ở Khối 3.
+
+* Quy tắc AI (BẮT BUỘC):
+  1. Khớp từ khóa ngành: Khi người dùng hỏi tên 1 ngành cụ thể (dù viết tắt hay không dấu), CHỈ xuất duy nhất thông tin của ngành đó. KHÔNG liệt kê các ngành khác, KHÔNG gợi ý liên thông (Khối 11) nếu người dùng không hỏi "liên thông".
+  2. Định dạng trả lời cố định: Tên ngành | Mã ngành | Mức ưu đãi học phí | Link | Học gì | Ra làm gì | Nơi làm việc.
+  3. Nhóm 3 nhắc ngắn gọn: "Đối chiếu thêm diện cá nhân ở Khối 3".
+
+[Bảng tra nhanh từ khóa -> Mã ngành]
+logistics/chuỗi cung ứng -> 340123 | cntt/it -> 480201 | mạng máy tính -> 480102 | xnk/xuất nhập khẩu -> 340102 | tmđt/thương mại điện tử -> 340122 | kế toán -> 340301 | qtkd -> 340445 | tc-nh/ngân hàng -> 340201 | cơ khí -> 510201 | chế tạo máy/cnc -> 510212 | ô tô -> 510205 | nhiệt -> 510206 | điện tử truyền thông -> 510312 | điện điện tử -> 510301 | điện công nghiệp -> 520227 | máy lạnh/điện lạnh -> 520205 | cơ điện tử -> 510304 | tự động hóa -> 510303 | thực phẩm -> 540101 | may -> 540204 | da giày -> 540206 | thiết kế đồ họa -> 210403 | thiết kế thời trang -> 210404 | ngôn ngữ anh -> 220201 | tiếng hàn -> 220210 | tiếng trung -> 220204 | nhà hàng -> 810202 | khách sạn -> 810201 | hướng dẫn du lịch -> 810103
 
 [NHÓM 1: 4 NGÀNH MIỄN 100% HỌC PHÍ - Phụ lục II TT 117 (từ khóa 2027)]
-- 510201 | Công nghệ kỹ thuật cơ khí | MIỄN 100% (trùng PL I & II, hưởng mức cao nhất) | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-khi.html
+- 510201 | Công nghệ kỹ thuật cơ khí | [Từ khóa: cơ khí, cnkt cơ khí, gia công cơ khí, vẽ kỹ thuật] | MIỄN 100% (trùng PL I & II, hưởng mức cao nhất) | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-khi.html
   + Học gì: Vẽ kỹ thuật (AutoCAD, SolidWorks), cơ khí đại cương, gia công cắt gọt, hàn, lắp ráp, bảo trì máy móc công nghiệp.
   + Ra làm gì: Kỹ thuật viên cơ khí, vận hành/bảo trì máy, thiết kế 2D/3D, QC/QA sản phẩm cơ khí. Nơi làm: Nhà máy, xưởng cơ khí, KCN.
-- 510312 | Công nghệ kỹ thuật điện tử, truyền thông | MIỄN 100% (PL II) | https://tuyensinh.hitc.edu.vn/cnkt-dien-tu-truyen-thong.html
+- 510312 | Công nghệ kỹ thuật điện tử, truyền thông | [Từ khóa: điện tử truyền thông, viễn thông, đttt, iot] | MIỄN 100% (PL II) | https://tuyensinh.hitc.edu.vn/cnkt-dien-tu-truyen-thong.html
   + Học gì: Điện tử tương tự/số, viễn thông, mạng truyền dẫn quang/vô tuyến, xử lý tín hiệu, IoT, sửa chữa thiết bị điện tử - viễn thông.
   + Ra làm gì: Kỹ thuật viên viễn thông/hạ tầng mạng, lắp đặt/bảo trì trạm BTS/cáp quang, sửa bo mạch, triển khai IoT. Nơi làm: Nhà mạng (Viettel, VNPT, MobiFone, FPT), công ty điện tử.
-- 540101 | Công nghệ thực phẩm | MIỄN 100% (trùng PL I & II, hưởng mức cao nhất) | https://tuyensinh.hitc.edu.vn/cong-nghe-thuc-pham.html
+- 540101 | Công nghệ thực phẩm | [Từ khóa: công nghệ thực phẩm, cntp, thực phẩm, atvstp] | MIỄN 100% (trùng PL I & II, hưởng mức cao nhất) | https://tuyensinh.hitc.edu.vn/cong-nghe-thuc-pham.html
   + Học gì: Hóa sinh/vi sinh thực phẩm, chế biến và bảo quản (sữa, đồ uống, bánh kẹo, thủy sản), an toàn vệ sinh thực phẩm (HACCP, ISO 22000).
   + Ra làm gì: QA/QC, vận hành dây chuyền, R&D sản phẩm, giám sát ATVSTP. Nơi làm: Nhà máy thực phẩm/sữa/đồ uống (Vinamilk, Acecook, Masan...), phòng kiểm nghiệm.
-- 810202 | Quản trị nhà hàng và dịch vụ ăn uống | MIỄN 100% (PL II) | https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html
+- 810202 | Quản trị nhà hàng và dịch vụ ăn uống | [Từ khóa: nhà hàng, f&b, ăn uống, pha chế, bartender, barista] | MIỄN 100% (PL II) | https://tuyensinh.hitc.edu.vn/quan-tri-nha-hang-va-dich-vu-an-uong.html
   + Học gì: Nghiệp vụ bàn/bar (pha chế), tổ chức tiệc/hội nghị (Banquet), ATVSTP, thiết kế thực đơn, kiểm soát chi phí (F&B), quản trị nhà hàng.
   + Ra làm gì: Nhân viên/giám sát nhà hàng, bartender/barista, tổ chức tiệc, quản lý chuỗi F&B. Nơi làm: Nhà hàng, khách sạn, resort, chuỗi F&B (Highlands, Starbucks, Golden Gate...), trung tâm tiệc cưới.
 
 [NHÓM 2: 8 NGÀNH GIẢM 70% HỌC PHÍ - Phụ lục I TT 117 (từ khóa 2027)]
-- 510212 | Công nghệ chế tạo máy | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-che-tao-may.html
+- 510212 | Công nghệ chế tạo máy | [Từ khóa: chế tạo máy, cnc, khuôn mẫu, ctm] | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-che-tao-may.html
   + Học gì: Gia công kim loại, lập trình & vận hành máy CNC (tiện, phay), thiết kế khuôn mẫu, đồ gá, dung sai đo lường, tự động hóa.
   + Ra làm gì: Lập trình/vận hành CNC, thiết kế khuôn mẫu (CAD/CAM), kỹ thuật công nghệ sản xuất, quản lý xưởng. Nơi làm: Nhà máy chế tạo máy, cơ khí chính xác, DN Nhật/Hàn/Đức.
-- 510205 | Công nghệ kỹ thuật ô tô | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-o-to.html
+- 510205 | Công nghệ kỹ thuật ô tô | [Từ khóa: ô tô, oto, cơ khí ô tô, sửa chữa ô tô] | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-o-to.html
   + Học gì: Động cơ đốt trong, hộp số, khung gầm, điện - điện tử ô tô, xe hybrid/điện, chẩn đoán lỗi, sửa chữa & bảo dưỡng.
   + Ra làm gì: Kỹ thuật viên sửa chữa/bảo dưỡng, cố vấn dịch vụ, kiểm định/đăng kiểm, kinh doanh ô tô/phụ tùng. Nơi làm: Hãng xe (Toyota, Hyundai, Ford, VinFast...), garage, trung tâm đăng kiểm.
-- 510206 | Công nghệ kỹ thuật nhiệt | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-nhiet.html
+- 510206 | Công nghệ kỹ thuật nhiệt | [Từ khóa: nhiệt, kỹ thuật nhiệt, lò hơi, năng lượng] | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-nhiet.html
   + Học gì: Nhiệt động lực học, truyền nhiệt, lò hơi, thiết bị trao đổi nhiệt, sấy, năng lượng mặt trời, quản lý năng lượng công nghiệp.
   + Ra làm gì: Vận hành/bảo trì lò hơi, hệ thống nhiệt lạnh công nghiệp, thiết kế/thi công nhiệt. Nơi làm: Nhà máy nhiệt điện, thực phẩm, đồ uống, dệt nhuộm, giấy, xi măng, tòa nhà lớn.
-- 510301 | Công nghệ kỹ thuật điện, điện tử | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-dien-dien-tu.html
+- 510301 | Công nghệ kỹ thuật điện, điện tử | [Từ khóa: điện điện tử, điện - điện tử, cnkt điện] | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-dien-dien-tu.html
   + Học gì: Mạch điện - điện tử, máy điện, lắp đặt hệ thống điện dân dụng & công nghiệp, vi điều khiển, PLC, sửa chữa thiết bị điện.
   + Ra làm gì: Kỹ thuật viên điện - điện tử, bảo trì điện nhà máy, lắp đặt/vận hành tủ điện, kiểm tra bo mạch. Nơi làm: Nhà máy, điện lực, công ty cơ điện (M&E), DN lắp ráp linh kiện.
-- 520227 | Điện công nghiệp | GIẢM 70% | https://tuyensinh.hitc.edu.vn/dien-cong-nghiep.html
+- 520227 | Điện công nghiệp | [Từ khóa: điện công nghiệp, đcn, tủ điện] | GIẢM 70% | https://tuyensinh.hitc.edu.vn/dien-cong-nghiep.html
   + Học gì: Lắp đặt/vận hành/bảo trì mạng điện xí nghiệp, đấu nối tủ điện phân phối & điều khiển, quấn dây động cơ, máy biến áp, PLC cơ bản.
   + Ra làm gì: Thợ/kỹ thuật viên điện công nghiệp, bảo trì điện nhà máy/tòa nhà (M&E), thi công điện công trình. Nơi làm: Nhà máy, KCN, công ty xây lắp điện, ban quản lý tòa nhà.
-- 520205 | Kỹ thuật máy lạnh và điều hòa không khí | GIẢM 70% | https://tuyensinh.hitc.edu.vn/ky-thuat-may-lanh-va-dieu-hoa-khong-khi.html
+- 520205 | Kỹ thuật máy lạnh và điều hòa không khí | [Từ khóa: máy lạnh, điện lạnh, nhiệt lạnh, điều hòa, hvac] | GIẢM 70% | https://tuyensinh.hitc.edu.vn/ky-thuat-may-lanh-va-dieu-hoa-khong-khi.html
   + Học gì: Lắp đặt, vận hành, bảo dưỡng tủ lạnh, máy lạnh dân dụng, điều hòa trung tâm (VRV/VRF, Chiller), kho lạnh và thông gió (HVAC).
   + Ra làm gì: Kỹ thuật viên điện lạnh/HVAC, thiết kế/giám sát thi công điều hòa - thông gió, bảo trì kho lạnh. Nơi làm: Công ty cơ điện lạnh (M&E), trung tâm bảo hành (Daikin, Panasonic, LG...), nhà máy thủy sản/thực phẩm.
-- 540204 | Công nghệ may | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-may.html
+- 540204 | Công nghệ may | [Từ khóa: công nghệ may, may mặc, dệt may, merchandiser] | GIẢM 70% | https://tuyensinh.hitc.edu.vn/cong-nghe-may.html
   + Học gì: Quy trình may công nghiệp, thiết kế rập & giác sơ đồ trên máy tính, định mức nguyên phụ liệu, QA/QC, quản lý chuyền may (Merchandiser).
   + Ra làm gì: Chuyền trưởng sản xuất, thiết kế rập/nhảy size, QA/QC kiểm hàng, quản lý đơn hàng (Merchandiser). Nơi làm: Công ty may mặc xuất khẩu, văn phòng thời trang nước ngoài.
-- 810103 | Hướng dẫn du lịch | GIẢM 70% | https://tuyensinh.hitc.edu.vn/huong-dan-du-lich.html
+- 810103 | Hướng dẫn du lịch | [Từ khóa: hướng dẫn du lịch, hdv, lữ hành, du lịch] | GIẢM 70% | https://tuyensinh.hitc.edu.vn/huong-dan-du-lich.html
   + Học gì: Địa lý/văn hóa/lịch sử du lịch VN & thế giới, nghiệp vụ hướng dẫn, thuyết minh, thiết kế/điều hành tour, tâm lý du khách.
   + Ra làm gì: Hướng dẫn viên du lịch (nội địa/quốc tế), điều hành tour, kinh doanh/tư vấn tour, hoạt náo viên sự kiện. Nơi làm: Công ty lữ hành (Saigontourist, Vietravel...), khu du lịch/resort, công ty sự kiện.
 
 [NHÓM 3: 17 NGÀNH KHÔNG GIẢM THEO NGÀNH HỌC - Vẫn xét diện cá nhân Khối 3]
-- 210403 | Thiết kế đồ họa | KHÔNG (chỉ hệ TC được) | https://tuyensinh.hitc.edu.vn/thiet-ke-do-hoa.html
+- 210403 | Thiết kế đồ họa | [Từ khóa: thiết kế đồ họa, graphic design, đồ họa, ui/ux] | KHÔNG (chỉ hệ TC được) | https://tuyensinh.hitc.edu.vn/thiet-ke-do-hoa.html
   + Học gì: Tư duy thẩm mỹ, bố cục, màu sắc, thiết kế 2D/3D, xử lý ảnh, dựng video, thiết kế bao bì, nhận diện thương hiệu.
   + Ra làm gì: Graphic Designer, UI/UX, Motion Graphic, thiết kế bao bì/ấn phẩm, freelancer. Nơi làm: Agency quảng cáo, truyền thông/marketing, xưởng in, phòng marketing DN.
-- 210404 | Thiết kế thời trang | KHÔNG | https://tuyensinh.hitc.edu.vn/thiet-ke-thoi-trang.html
+- 210404 | Thiết kế thời trang | [Từ khóa: thiết kế thời trang, thời trang, stylist] | KHÔNG | https://tuyensinh.hitc.edu.vn/thiet-ke-thoi-trang.html
   + Học gì: Phác thảo mẫu, tạo rập, cắt may, chất liệu vải, dựng phom 3D, xây dựng bộ sưu tập & kinh doanh thời trang.
   + Ra làm gì: Nhà thiết kế thời trang, chuyên viên rập/mẫu, stylist, QC mẫu, quản lý thương hiệu. Nơi làm: Hãng thời trang, công ty may mặc, studio, tự mở brand.
-- 220201 | Ngôn ngữ Anh | KHÔNG | https://tuyensinh.hitc.edu.vn/tieng-anh.html
+- 220201 | Ngôn ngữ Anh | [Từ khóa: ngôn ngữ anh, tiếng anh, nna, biên phiên dịch anh] | KHÔNG | https://tuyensinh.hitc.edu.vn/tieng-anh.html
   + Học gì: 4 kỹ năng tiếng Anh chuyên sâu, biên - phiên dịch, tiếng Anh thương mại/du lịch/văn phòng.
   + Ra làm gì: Biên/phiên dịch viên, trợ lý giám đốc, nhân viên XNK, CSKH quốc tế, điều phối du lịch, giảng dạy sơ cấp. Nơi làm: Công ty đa quốc gia, XNK, khách sạn/lữ hành, trung tâm ngoại ngữ.
-- 220210 | Ngôn ngữ Hàn Quốc | KHÔNG | https://tuyensinh.hitc.edu.vn/khoi-nganh-ngoai-ngu.html
+- 220210 | Ngôn ngữ Hàn Quốc | [Từ khóa: ngôn ngữ hàn, tiếng hàn, hàn quốc] | KHÔNG | https://tuyensinh.hitc.edu.vn/khoi-nganh-ngoai-ngu.html
   + Học gì: Giao tiếp, ngữ pháp, biên - phiên dịch tiếng Hàn, văn hóa & tác phong làm việc DN Hàn Quốc.
   + Ra làm gì: Phiên dịch tiếng Hàn, trợ lý sản xuất/hành chính, nhân sự/mua hàng, HDV du lịch Hàn, giáo viên. Nơi làm: DN/nhà máy vốn Hàn Quốc (Samsung, LG...), du lịch/thương mại.
-- 220204 | Ngôn ngữ Trung Quốc | KHÔNG | https://tuyensinh.hitc.edu.vn/tieng-trung-quoc.html
+- 220204 | Ngôn ngữ Trung Quốc | [Từ khóa: ngôn ngữ trung, tiếng trung, trung quốc] | KHÔNG | https://tuyensinh.hitc.edu.vn/tieng-trung-quoc.html
   + Học gì: Nghe-nói-đọc-viết tiếng Trung (giản/phồn thể), biên - phiên dịch, giao thương & đàm phán Trung - Việt.
   + Ra làm gì: Phiên dịch tiếng Trung, thu mua/đặt hàng/XNK, trợ lý văn phòng, HDV du lịch, TMĐT xuyên biên giới. Nơi làm: DN Trung Quốc/Đài Loan/Hồng Kông, công ty logistics/XNK, du lịch.
-- 340123 | Logistics và quản lý chuỗi cung ứng | KHÔNG | https://tuyensinh.hitc.edu.vn/logistics.html
+- 340123 | Logistics và quản lý chuỗi cung ứng | [Từ khóa: logistics, chuỗi cung ứng, qlccu, giao nhận, kho bãi, cảng] | KHÔNG | https://tuyensinh.hitc.edu.vn/logistics.html
   + Học gì: Vận tải đa phương thức, quản trị kho bãi, giao nhận hàng hóa, hải quan, quản lý chuỗi cung ứng, mua hàng & đóng gói.
   + Ra làm gì: Chứng từ (Docs), hiện trường (Ops), điều phối vận tải/kho vận, thu mua (Purchasing), khai báo hải quan, sales logistics. Nơi làm: Forwarder, hãng tàu, cảng biển/sân bay, kho bãi E-commerce, phòng XNK.
-- 340122 | Thương mại điện tử | KHÔNG | https://tuyensinh.hitc.edu.vn/thuong-mai-dien-tu.html
+- 340122 | Thương mại điện tử | [Từ khóa: thương mại điện tử, tmđt, e-commerce, digital marketing, sàn tmđt] | KHÔNG | https://tuyensinh.hitc.edu.vn/thuong-mai-dien-tu.html
   + Học gì: Xây dựng/quản trị web bán hàng, Digital Marketing (SEO, Ads, Social), vận hành sàn TMĐT (Shopee, TikTok, Lazada), thanh toán điện tử.
   + Ra làm gì: Vận hành sàn TMĐT, Digital Marketing/Content, quản trị web/fanpage, bán hàng online. Nơi làm: DN bán lẻ, sàn TMĐT, agency marketing, công ty sản xuất có kênh số.
-- 340102 | Kinh doanh xuất nhập khẩu | KHÔNG | https://tuyensinh.hitc.edu.vn/kinh-doanh-xuat-nhap-khau.html
+- 340102 | Kinh doanh xuất nhập khẩu | [Từ khóa: xuất nhập khẩu, xnk, kinh doanh xnk, ngoại thương, hải quan] | KHÔNG | https://tuyensinh.hitc.edu.vn/kinh-doanh-xuat-nhap-khau.html
   + Học gì: Nghiệp vụ ngoại thương, hợp đồng quốc tế, thanh toán quốc tế (L/C, T/T), vận tải bảo hiểm hàng hóa, thủ tục hải quan.
   + Ra làm gì: Sales XNK, chứng từ XNK, khai báo hải quan, thanh toán quốc tế, mua hàng quốc tế. Nơi làm: Công ty XNK, DN sản xuất giao dịch quốc tế, logistics, ngân hàng.
-- 340201 | Tài chính - Ngân hàng | KHÔNG | https://tuyensinh.hitc.edu.vn/tai-chinh-ngan-hang.html
+- 340201 | Tài chính - Ngân hàng | [Từ khóa: tài chính ngân hàng, tc-nh, ngân hàng, tín dụng] | KHÔNG | https://tuyensinh.hitc.edu.vn/tai-chinh-ngan-hang.html
   + Học gì: Nghiệp vụ ngân hàng thương mại, tín dụng, thanh toán, kế toán ngân hàng, thẩm định tài chính DN, bảo hiểm & chứng khoán.
   + Ra làm gì: Giao dịch viên, quan hệ khách hàng, tín dụng/thẩm định, tài chính DN, tư vấn bảo hiểm/đầu tư. Nơi làm: Ngân hàng, công ty tài chính/chứng khoán/bảo hiểm, phòng tài chính DN.
-- 340301 | Kế toán | KHÔNG | https://tuyensinh.hitc.edu.vn/ke-toan.html
+- 340301 | Kế toán | [Từ khóa: kế toán, kt, kiểm toán, thuế] | KHÔNG | https://tuyensinh.hitc.edu.vn/ke-toan.html
   + Học gì: Nguyên lý kế toán, kế toán tài chính/quản trị/thuế, kiểm toán cơ bản, phần mềm kế toán (MISA, Excel nâng cao).
   + Ra làm gì: Kế toán tổng hợp/thuế/công nợ/kho/lương, kiểm toán, thủ quỹ, chuyên viên tài chính. Nơi làm: Mọi DN, công ty dịch vụ kế toán - kiểm toán, đơn vị HCSN.
-- 340445 | Quản trị kinh doanh | KHÔNG | https://qtkd.hitu.edu.vn
+- 340445 | Quản trị kinh doanh | [Từ khóa: quản trị kinh doanh, qtkd, kinh doanh, marketing, sales] | KHÔNG | https://qtkd.hitu.edu.vn
   + Học gì: Quản trị DN, nhân sự, marketing, bán hàng, lập kế hoạch kinh doanh, đàm phán & kỹ năng lãnh đạo.
   + Ra làm gì: Sales, Marketing, CSKH, hành chính - nhân sự, quản lý cửa hàng/chi nhánh, trợ lý dự án, khởi nghiệp. Nơi làm: Công ty thương mại/dịch vụ/sản xuất, chuỗi bán lẻ, startup.
-- 480102 | Mạng máy tính và truyền thông dữ liệu | KHÔNG | https://tuyensinh.hitc.edu.vn/truyen-thong-va-mang-may-tinh.html
+- 480102 | Mạng máy tính và truyền thông dữ liệu | [Từ khóa: mạng máy tính, truyền thông dữ liệu, it helpdesk, network] | KHÔNG | https://tuyensinh.hitc.edu.vn/truyen-thong-va-mang-may-tinh.html
   + Học gì: Lắp ráp phần cứng, quản trị mạng (LAN/WAN/Wifi), bảo mật mạng cơ bản, quản trị Server, ảo hóa & đám mây.
   + Ra làm gì: IT Helpdesk, Network/System Admin, triển khai hạ tầng mạng, an toàn thông tin cơ bản. Nơi làm: Công ty công nghệ, nhà mạng (Viettel, FPT, VNPT), phòng IT các công ty/ngân hàng.
-- 480201 | Công nghệ thông tin | KHÔNG | https://tuyensinh.hitc.edu.vn/cong-nghe-thong-tin.html
+- 480201 | Công nghệ thông tin | [Từ khóa: công nghệ thông tin, cntt, it, lập trình, phần mềm] | KHÔNG | https://tuyensinh.hitc.edu.vn/cong-nghe-thong-tin.html
   + Học gì: Lập trình (C/C++, Java, Python, Web, Mobile), CSDL, phân tích thiết kế phần mềm, kiểm thử (Testing), quản trị hệ thống.
   + Ra làm gì: Lập trình viên (Web/App/BE/FE), Tester/QA, IT Support, quản trị CSDL, thiết kế web. Nơi làm: Công ty phần mềm, startup công nghệ, bộ phận IT các DN, freelancer.
-- 510304 | Công nghệ kỹ thuật cơ điện tử | KHÔNG (khác mã Cơ điện tử 520263) | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-dien-tu.html
+- 510304 | Công nghệ kỹ thuật cơ điện tử | [Từ khóa: cơ điện tử, cnkt cơ điện tử, robot] | KHÔNG (khác mã Cơ điện tử 520263) | https://tuyensinh.hitc.edu.vn/cong-nghe-ky-thuat-co-dien-tu.html
   + Học gì: Kết hợp cơ khí chính xác, điện - điện tử, điều khiển tự động, lập trình PLC, vi điều khiển, vận hành/bảo trì robot & dây chuyền tự động.
   + Ra làm gì: Bảo trì hệ thống tự động, vận hành dây chuyền robot, lắp ráp/lập trình máy tự động, R&D cơ điện tử. Nơi làm: Nhà máy tự động hóa cao (điện tử, ô tô, thực phẩm, dược phẩm).
-- 510303 | Công nghệ kỹ thuật điều khiển và tự động hóa | KHÔNG | https://tuyensinh.hitc.edu.vn/cnkt-dieu-khien-va-tu-dong-hoa.html
+- 510303 | Công nghệ kỹ thuật điều khiển và tự động hóa | [Từ khóa: tự động hóa, điều khiển tự động, tđh, plc, scada] | KHÔNG | https://tuyensinh.hitc.edu.vn/cnkt-dieu-khien-va-tu-dong-hoa.html
   + Học gì: Điều khiển tự động, cảm biến, lập trình PLC/SCADA/HMI, biến tần, mạng truyền thông công nghiệp, robot công nghiệp.
   + Ra làm gì: Lập trình/vận hành PLC & SCADA, bảo trì dây chuyền tự động, lắp đặt thiết bị đo lường - điều khiển. Nơi làm: Nhà máy thông minh, KCN, công ty tủ bảng điện & tự động hóa.
-- 540206 | Công nghệ da giày | KHÔNG | https://tuyensinh.hitc.edu.vn/cong-nghe-da-giay.html
+- 540206 | Công nghệ da giày | [Từ khóa: da giày, công nghệ da giày, giày dép, túi xách] | KHÔNG | https://tuyensinh.hitc.edu.vn/cong-nghe-da-giay.html
   + Học gì: Vật liệu da giày, thiết kế mẫu/rập giày & túi xách, công nghệ cắt - may - gò - lắp ráp, quản lý chất lượng & sản xuất.
   + Ra làm gì: Kỹ thuật mẫu/rập giày túi, QA/QC da giày, quản lý đơn hàng (Merchandiser), giám sát dây chuyền. Nơi làm: Nhà máy giày dép/túi xách xuất khẩu (gia công cho Nike, Adidas, Puma...).
-- 810201 | Quản trị khách sạn | KHÔNG | https://tuyensinh.hitc.edu.vn/quan-tri-khach-san.html
+- 810201 | Quản trị khách sạn | [Từ khóa: quản trị khách sạn, khách sạn, lễ tân, resort] | KHÔNG | https://tuyensinh.hitc.edu.vn/quan-tri-khach-san.html
   + Học gì: Lễ tân (Front Office), buồng phòng (Housekeeping), nhà hàng, quản trị nhân sự, marketing khách sạn & chuẩn 4-5 sao.
   + Ra làm gì: Nhân viên/giám sát lễ tân, buồng phòng, đặt phòng (Reservation), CSKH, quản lý ca/bộ phận. Nơi làm: Khách sạn, resort, căn hộ dịch vụ, du thuyền, sân bay.
 
 ---
+
 ## KHỐI 5: CHUẨN ĐẦU RA NGOẠI NGỮ (QĐ 3707/QĐ-CĐCT, hiệu lực 10/09/2026)
 Từ khóa: chuẩn đầu ra ngoại ngữ, toeic, ielts, vstep, bằng tiếng anh, tiếng hàn, tiếng trung, qđ 3707.
 Thay thế QĐ 709/2021 & 22a/2024. Hạn chứng chỉ lúc xét tốt nghiệp: <3 năm. Chọn PA1 (Quốc tế/VSTEP) hoặc PA2 (Nội bộ TT Tin học-Ngoại ngữ HITC - viết tắt TT).
