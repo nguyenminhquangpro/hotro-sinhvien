@@ -113,7 +113,8 @@ logistics/chuỗi cung ứng -> 340123 | cntt/it -> 480201 | mạng máy tính -
   + Học gì: Địa lý/văn hóa/lịch sử du lịch VN & thế giới, nghiệp vụ hướng dẫn, thuyết minh, thiết kế/điều hành tour, tâm lý du khách.
   + Ra làm gì: Hướng dẫn viên du lịch (nội địa/quốc tế), điều hành tour, kinh doanh/tư vấn tour, hoạt náo viên sự kiện. Nơi làm: Công ty lữ hành (Saigontourist, Vietravel...), khu du lịch/resort, công ty sự kiện.
 
-[NHÓM 3: 17 NGÀNH KHÔNG GIẢM THEO NGÀNH HỌC - Vẫn xét diện cá nhân Khối 3]
+[NHÓM 3: 17 NGÀNH KHÔNG GIẢM THEO NGÀNH HỌC - Vẫn xét diện cá nhân theo NĐ 238/2025/NĐ-CP]
+* Lưu ý bắt buộc cho AI: Các ngành dưới đây KHÔNG giảm học phí đại trà cho tất cả SV, nhưng vẫn CÓ một số SV được miễn/giảm (50%, 70%, 100%) theo đối tượng cá nhân quy định tại Điều 15, 16 Nghị định 238/2025/NĐ-CP (xem Khối 3).
 - 210403 | Thiết kế đồ họa | [Từ khóa: thiết kế đồ họa, graphic design, đồ họa, ui/ux] | KHÔNG (chỉ hệ TC được) | https://tuyensinh.hitc.edu.vn/thiet-ke-do-hoa.html
   + Học gì: Tư duy thẩm mỹ, bố cục, màu sắc, thiết kế 2D/3D, xử lý ảnh, dựng video, thiết kế bao bì, nhận diện thương hiệu.
   + Ra làm gì: Graphic Designer, UI/UX, Motion Graphic, thiết kế bao bì/ấn phẩm, freelancer. Nơi làm: Agency quảng cáo, truyền thông/marketing, xưởng in, phòng marketing DN.
