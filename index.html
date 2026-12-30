@@ -324,17 +324,12 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   position:relative;
   overflow:hidden;
 }
-/* 1. Tắt animation vẽ lại background-position trên viền trên */
 .welcome::before{
   content:"";
   position:absolute;
   top:0;left:0;right:0;
   height:4px;
   background:linear-gradient(90deg,var(--navy),var(--blue-2),#38bdf8,var(--blue));
-}
-@keyframes accent-flow{
-  0%{background-position:0% 50%}
-  100%{background-position:200% 50%}
 }
 .welcome.hidden{display:none}
 .welcome-head{display:flex;align-items:center;gap:16px;margin-bottom:20px}
@@ -438,12 +433,30 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   box-shadow:0 2px 8px rgba(10,93,168,.24);
 }
 .ticker-badge svg{width:13.5px;height:13.5px;flex:none}
-/* 2. Bỏ mask-image nặng, dùng GPU layer riêng cho thanh chạy chữ */
 .ticker-viewport{
   flex:1;
   min-width:0;
   overflow:hidden;
   position:relative;
+}
+.ticker-viewport::before,.ticker-viewport::after{
+  content:"";
+  position:absolute;
+  top:0;bottom:0;
+  width:20px;
+  z-index:2;
+  pointer-events:none;
+}
+.ticker-viewport::before{
+  left:0;
+  background:linear-gradient(90deg,var(--chip-bg) 0%,transparent 100%);
+}
+.ticker-viewport::after{
+  right:0;
+  background:linear-gradient(270deg,var(--surface) 0%,transparent 100%);
+}
+[data-theme="dark"] .ticker-viewport::after{
+  background:linear-gradient(270deg,var(--bot-bg) 0%,transparent 100%);
 }
 .ticker-row{
   display:flex;
@@ -452,11 +465,6 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   transform:translate3d(0,0,0);
   backface-visibility:hidden;
   animation:ticker-scroll 30s linear infinite;
-}
-
-
-.ticker-banner:hover .ticker-row{
-  animation-play-state:paused !important;
 }
 .ticker-track{
   display:flex;
@@ -488,8 +496,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   opacity:.75;
   flex:none;
 }
-
-    @keyframes ticker-scroll{
+@keyframes ticker-scroll{
   0%{transform:translate3d(0,0,0)}
   100%{transform:translate3d(-50%,0,0)}
 }
@@ -965,6 +972,7 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   .more-menu{min-width:220px}
 
   .chat{padding:14px 12px;gap:12px}
+  #themeToggle{display:none}
   .welcome{
     padding:8px 2px;
     margin:auto 0;
@@ -973,8 +981,10 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
     box-shadow:none;
     border-radius:0;
   }
+  .welcome::before{display:none}
   .welcome-head{gap:11px;margin-bottom:14px}
   .bot-avatar-lg{width:42px;height:42px;border-radius:12px}
+  .bot-avatar-lg::after{width:10px;height:10px;border-width:2px;right:-2px;bottom:-2px}
   .bot-avatar-lg svg{width:34px;height:34px}
   .kicker{font-size:10.5px}
   .welcome h2{font-size:17.5px;line-height:1.28}
@@ -1346,7 +1356,9 @@ try{
   if(FONT_STEPS.includes(saved))fontScale=saved;
 }catch{}
 function applyFontScale(){
-  const base=window.matchMedia("(max-width:800px)").matches?16:15.5;
+  const isMobile=window.matchMedia("(max-width:800px)").matches;
+  const base=isMobile?16:15.5;
+  question.placeholder=isMobile?"Hỏi hoặc đính kèm tệp…":"Nhập câu hỏi hoặc đính kèm tài liệu (ảnh, PDF, TXT)…";
   const px=(base*fontScale/100).toFixed(1)+"px";
   document.documentElement.style.setProperty("--msg-fs",px);
   const fv=$("fontVal");
