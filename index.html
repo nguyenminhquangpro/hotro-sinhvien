@@ -302,7 +302,10 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   display:flex;
   flex-direction:column;
   gap:16px;
-  background:var(--chat-bg);
+  background:
+    radial-gradient(ellipse 70% 45% at 15% 0%,rgba(16,111,196,.065),transparent 65%),
+    radial-gradient(ellipse 60% 40% at 88% 100%,rgba(15,45,89,.055),transparent 65%),
+    var(--chat-bg);
   scrollbar-width:thin;
   scrollbar-color:#98abbf transparent;
   scroll-behavior:smooth;
@@ -311,27 +314,54 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 /* Welcome screen */
 .welcome{
   width:100%;
-  max-width:960px;
+  max-width:920px;
   margin:auto;
-  padding:30px 32px;
-  background:var(--surface);
+  padding:30px 32px 28px;
+  background:linear-gradient(180deg,var(--surface) 0%,var(--row-alt) 100%);
   border:1px solid var(--line);
-  border-radius:20px;
-  box-shadow:var(--shadow-md);
+  border-radius:24px;
+  box-shadow:0 12px 34px rgba(15,45,89,.08),0 2px 6px rgba(15,45,89,.04);
+  position:relative;
+  overflow:hidden;
+}
+.welcome::before{
+  content:"";
+  position:absolute;
+  top:0;left:0;right:0;
+  height:4px;
+  background:linear-gradient(90deg,var(--navy),var(--blue-2),#38bdf8,var(--blue));
+  background-size:200% 100%;
+  animation:accent-flow 8s linear infinite;
+}
+@keyframes accent-flow{
+  0%{background-position:0% 50%}
+  100%{background-position:200% 50%}
 }
 .welcome.hidden{display:none}
-.welcome-head{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.welcome-head{display:flex;align-items:center;gap:16px;margin-bottom:20px}
 .bot-avatar-lg{
-  width:52px;
-  height:52px;
-  border-radius:15px;
+  width:56px;
+  height:56px;
+  border-radius:16px;
   background:linear-gradient(135deg,#dceefd,#b8d8f7);
   display:grid;
   place-items:center;
   flex:none;
-  box-shadow:0 3px 10px rgba(10,93,168,.15);
+  box-shadow:0 6px 16px rgba(10,93,168,.18);
+  position:relative;
 }
-.bot-avatar-lg svg{width:40px;height:40px;display:block}
+.bot-avatar-lg::after{
+  content:"";
+  position:absolute;
+  right:-2px;bottom:-2px;
+  width:13px;height:13px;
+  border-radius:50%;
+  background:#16a34a;
+  border:2.5px solid var(--surface);
+  box-shadow:0 0 0 2px rgba(22,163,74,.2);
+}
+.bot-avatar-lg svg{width:44px;height:44px;display:block}
+.kicker-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .kicker{
   font-size:11.5px;
   letter-spacing:.09em;
@@ -340,58 +370,125 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   text-transform:uppercase;
 }
 [data-theme="dark"] .kicker{color:var(--link)}
+.status-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  font-size:11.5px;
+  font-weight:600;
+  color:var(--ok);
+  background:var(--ok-bg);
+  padding:2px 9px;
+  border-radius:999px;
+}
+.status-pill::before{
+  content:"";
+  width:6px;height:6px;
+  border-radius:50%;
+  background:var(--ok);
+  animation:status-pulse 2s ease-in-out infinite;
+}
+@keyframes status-pulse{0%,100%{opacity:1}50%{opacity:.35}}
 .welcome h2{
-  font-size:23px;
+  font-size:24px;
   font-weight:700;
-  letter-spacing:-.015em;
+  letter-spacing:-.02em;
   color:var(--ink);
-  margin:2px 0 0;
-  line-height:1.3;
+  margin:3px 0 0;
+  line-height:1.28;
   text-wrap:balance;
 }
 .welcome-desc{
-  margin:0 0 20px;
+  margin:0 0 18px;
   color:var(--muted);
-  font-size:15px;
+  font-size:14.8px;
   line-height:1.6;
 }
-.suggest-grid{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:12px;
-}
-.suggest-card{
+
+/* Single clean announcement marquee */
+.ticker-banner{
+  margin-top:0;
+  padding:8px 12px 8px 8px;
+  border-radius:999px;
+  background:linear-gradient(135deg,var(--chip-bg),var(--surface));
+  border:1px solid var(--chip-border);
   display:flex;
   align-items:center;
-  gap:12px;
-  text-align:left;
-  padding:14px 16px;
-  border-radius:14px;
-  border:1px solid var(--line);
-  background:var(--surface);
-  color:var(--ink);
-  box-shadow:var(--shadow-sm);
+  gap:14px;
+  overflow:hidden;
+  box-shadow:0 4px 14px rgba(10,93,168,.08);
 }
-.suggest-card:hover{
-  border-color:var(--blue-2);
-  background:var(--blue-soft);
-  transform:translateY(-1px);
-  box-shadow:var(--shadow-md);
+[data-theme="dark"] .ticker-banner{
+  background:linear-gradient(135deg,var(--chip-bg),var(--bot-bg));
+  box-shadow:0 4px 16px rgba(0,0,0,.28);
 }
-.sg-ico{
-  width:38px;
-  height:38px;
-  border-radius:11px;
-  background:var(--chip-bg);
-  border:1px solid var(--line-soft);
+.ticker-badge{
+  flex:none;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 13px;
+  border-radius:999px;
+  background:linear-gradient(135deg,var(--blue),var(--blue-2));
+  color:#fff;
+  font-size:11.5px;
+  font-weight:700;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  white-space:nowrap;
+  box-shadow:0 2px 8px rgba(10,93,168,.24);
+}
+.ticker-badge svg{width:13.5px;height:13.5px;flex:none}
+.ticker-viewport{
+  flex:1;
+  min-width:0;
+  overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 3%,#000 97%,transparent 100%);
+  mask-image:linear-gradient(90deg,transparent 0%,#000 3%,#000 97%,transparent 100%);
+}
+.ticker-row{
+  display:flex;
+  width:max-content;
+  will-change:transform;
+  animation:ticker-scroll 24s linear infinite !important;
+}
+.ticker-banner:hover .ticker-row{
+  animation-play-state:paused !important;
+}
+.ticker-track{
+  display:flex;
+  align-items:center;
+  gap:32px;
+  padding-right:32px;
+  white-space:nowrap;
+}
+.ticker-msg{
+  display:inline-block;
+  font-size:14px;
+  font-weight:500;
+  color:var(--chip-ink);
+  line-height:1.4;
+  letter-spacing:-.005em;
+}
+.ticker-msg strong{
+  font-weight:700;
   color:var(--blue);
-  display:grid;
-  place-items:center;
+}
+[data-theme="dark"] .ticker-msg strong{
+  color:var(--link);
+}
+.ticker-sep{
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--blue),#38bdf8);
+  opacity:.75;
   flex:none;
 }
-[data-theme="dark"] .sg-ico{color:var(--link)}
-.sg-ico svg{width:19px;height:19px;display:block}
-.sg-text strong{display:block;font-size:14.5px;font-weight:600;color:var(--ink)}
+@keyframes ticker-scroll{
+  0%{transform:translateX(0)}
+  100%{transform:translateX(-50%)}
+}
 
 /* Message rows */
 .msg-row{display:flex;gap:10px;max-width:86%;align-items:flex-start;animation:msg-in .18s ease-out}
@@ -872,27 +969,17 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
     box-shadow:none;
     border-radius:0;
   }
-  .welcome-head{gap:11px;margin-bottom:8px}
+  .welcome-head{gap:11px;margin-bottom:14px}
   .bot-avatar-lg{width:42px;height:42px;border-radius:12px}
   .bot-avatar-lg svg{width:34px;height:34px}
   .kicker{font-size:10.5px}
   .welcome h2{font-size:17.5px;line-height:1.28}
   .welcome-desc{font-size:13.5px;line-height:1.5;margin:0 0 14px}
 
-  .suggest-grid{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:8px;
-  }
-  .suggest-card{
-    flex-direction:column;
-    align-items:flex-start;
-    gap:8px;
-    padding:12px;
-    border-radius:13px;
-  }
-  .sg-ico{width:32px;height:32px;border-radius:9px}
-  .sg-ico svg{width:17px;height:17px}
-  .sg-text strong{font-size:13px;line-height:1.32}
+  .ticker-banner{padding:6px 10px 6px 6px;gap:10px;margin-top:6px}
+  .ticker-badge{padding:4px 10px;font-size:10.5px}
+  .ticker-msg{font-size:13px}
+  .ticker-track{gap:22px;padding-right:22px}
 
   :root{--msg-fs:16px}
   .msg-row{max-width:100%;gap:0}
@@ -931,14 +1018,14 @@ html.gs-embed .layout, html.gs-embed .main, html.gs-embed .panel { min-height:0;
 html.gs-embed .chat { flex:1 1 0; min-height:0; overflow-y:auto; scroll-behavior:auto; padding:12px 16px; }
 html.gs-embed .welcome { margin:8px auto; flex-shrink:0; padding:16px 20px; }
 html.gs-embed .welcome-desc { margin-bottom:10px; }
-html.gs-embed .suggest-card { padding:10px 12px; }
+html.gs-embed .ticker-banner { padding:7px 12px; }
 html.gs-embed .modal-backdrop { position:absolute; inset:0; overflow-y:auto; }
 html.gs-embed .toast { position:absolute; }
 @media(max-width:800px){
  html.gs-embed .shell { height:560px; }
  html.gs-embed .chat { padding:10px 12px; }
  html.gs-embed .welcome { margin:4px 0; padding:6px 2px; }
- html.gs-embed .suggest-card { padding:8px 10px; }
+ html.gs-embed .ticker-banner { padding:6px 10px; }
  html.gs-embed .bar textarea { font-size:16px; }
 }
 </style>
@@ -1047,36 +1134,34 @@ html.gs-embed .toast { position:absolute; }
                 </svg>
               </div>
               <div>
-                <span class="kicker">Trợ lý học vụ HITC</span>
+                <div class="kicker-row">
+                  <span class="kicker">Trợ lý học vụ HITC</span>
+                  <span class="status-pill">Sẵn sàng hỗ trợ</span>
+                </div>
                 <h2>Xin chào, bạn cần hỗ trợ gì?</h2>
               </div>
             </div>
-            <p class="welcome-desc">Hỏi nhanh về quy chế, học bổng, thủ tục tốt nghiệp hoặc đính kèm tài liệu cần đối chiếu.</p>
-            <div class="suggest-grid">
-              <button type="button" class="suggest-card" data-q="Chuẩn đầu ra ngoại ngữ của HITC là bao nhiêu?">
-                <span class="sg-ico" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-                </span>
-                <span class="sg-text"><strong>Chuẩn đầu ra ngoại ngữ</strong></span>
-              </button>
-              <button type="button" class="suggest-card" data-q="Thủ tục và điều kiện bảo lưu kết quả học tập như thế nào?">
-                <span class="sg-ico" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="13" y2="16"/></svg>
-                </span>
-                <span class="sg-text"><strong>Thủ tục bảo lưu</strong></span>
-              </button>
-              <button type="button" class="suggest-card" data-q="Điều kiện xét và mức học bổng khuyến khích học tập (KKHT)?">
-                <span class="sg-ico" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-                </span>
-                <span class="sg-text"><strong>Học bổng KKHT</strong></span>
-              </button>
-              <button type="button" class="suggest-card" data-q="Hồ sơ và nơi nộp xét tốt nghiệp ở đâu?">
-                <span class="sg-ico" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-                </span>
-                <span class="sg-text"><strong>Hồ sơ xét tốt nghiệp</strong></span>
-              </button>
+            <div class="ticker-banner" role="region" aria-label="Giới thiệu ứng dụng tư vấn sinh viên HITC">
+              <span class="ticker-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                Giới thiệu
+              </span>
+              <div class="ticker-viewport">
+                <div class="ticker-row">
+                  <div class="ticker-track">
+                    <span class="ticker-msg">Ứng dụng tư vấn dành cho học sinh, sinh viên về <strong>thông tin ngành nghề</strong>, <strong>nhà trường</strong> và các <strong>quy chế, quy định</strong> học vụ HITC</span>
+                    <span class="ticker-sep" aria-hidden="true"></span>
+                    <span class="ticker-msg">Giải đáp nhanh chóng về <strong>tuyển sinh</strong>, <strong>học bổng</strong>, <strong>học phí</strong>, <strong>bảo lưu</strong> và <strong>tốt nghiệp</strong></span>
+                    <span class="ticker-sep" aria-hidden="true"></span>
+                  </div>
+                  <div class="ticker-track" aria-hidden="true">
+                    <span class="ticker-msg">Ứng dụng tư vấn dành cho học sinh, sinh viên về <strong>thông tin ngành nghề</strong>, <strong>nhà trường</strong> và các <strong>quy chế, quy định</strong> học vụ HITC</span>
+                    <span class="ticker-sep" aria-hidden="true"></span>
+                    <span class="ticker-msg">Giải đáp nhanh chóng về <strong>tuyển sinh</strong>, <strong>học bổng</strong>, <strong>học phí</strong>, <strong>bảo lưu</strong> và <strong>tốt nghiệp</strong></span>
+                    <span class="ticker-sep" aria-hidden="true"></span>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1093,7 +1178,7 @@ html.gs-embed .toast { position:absolute; }
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
             </button>
             <input type="file" id="fileInput" hidden multiple accept="image/png,image/jpeg,image/webp,image/gif,.pdf,.txt,.md,.csv,.json,.log,.xml">
-            <textarea id="question" rows="1" maxlength="4000" placeholder="Nhập câu hỏi…" aria-label="Câu hỏi"></textarea>
+            <textarea id="question" rows="1" maxlength="4000" placeholder="Nhập câu hỏi hoặc đính kèm tài liệu (ảnh, PDF, TXT)…" aria-label="Câu hỏi"></textarea>
             <button type="button" class="tool-btn" id="mic" aria-label="Bật micro" title="Nhập bằng giọng nói tiếng Việt">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
             </button>
@@ -1340,7 +1425,6 @@ function updateSendButton(){
 function setBusy(state){
   busy=state;
   updateSendButton();
-  document.querySelectorAll(".suggest-card").forEach(b=>b.disabled=state);
   $("attach").disabled=state;
 }
 
@@ -2112,7 +2196,6 @@ async function send(presetText,opts={}){
 $("send").onclick=()=>send();
 question.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing){e.preventDefault();if(!busy)send();}});
 question.addEventListener("input",resizeQuestion);
-document.querySelectorAll(".suggest-card").forEach(b=>b.onclick=()=>{if(!busy)send(b.dataset.q);});
 
 $("message").addEventListener("input",updateFbCount);
 document.querySelectorAll(".topic-chip").forEach(btn=>{
