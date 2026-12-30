@@ -314,13 +314,13 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
 /* Welcome screen */
 .welcome{
   width:100%;
-  max-width:920px;
+  max-width:740px;
   margin:auto;
-  padding:30px 32px 28px;
-  background:linear-gradient(180deg,var(--surface) 0%,var(--row-alt) 100%);
+  padding:28px 30px 26px;
+  background:var(--surface);
   border:1px solid var(--line);
-  border-radius:24px;
-  box-shadow:0 12px 34px rgba(15,45,89,.08),0 2px 6px rgba(15,45,89,.04);
+  border-radius:22px;
+  box-shadow:0 10px 30px rgba(15,45,89,.07),0 1px 3px rgba(15,45,89,.04);
   position:relative;
   overflow:hidden;
 }
@@ -328,37 +328,31 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   content:"";
   position:absolute;
   top:0;left:0;right:0;
-  height:4px;
-  background:linear-gradient(90deg,var(--navy),var(--blue-2),#38bdf8,var(--blue));
+  height:3.5px;
+  background:linear-gradient(90deg,var(--navy),var(--blue-2),#38bdf8);
 }
 .welcome.hidden{display:none}
-.welcome-head{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+.welcome-head{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  margin-bottom:14px;
+}
 .bot-avatar-lg{
-  width:56px;
-  height:56px;
+  width:54px;
+  height:54px;
   border-radius:16px;
   background:linear-gradient(135deg,#dceefd,#b8d8f7);
   display:grid;
   place-items:center;
   flex:none;
-  box-shadow:0 6px 16px rgba(10,93,168,.18);
-  position:relative;
+  box-shadow:0 4px 14px rgba(10,93,168,.16);
 }
-.bot-avatar-lg::after{
-  content:"";
-  position:absolute;
-  right:-2px;bottom:-2px;
-  width:13px;height:13px;
-  border-radius:50%;
-  background:#16a34a;
-  border:2.5px solid var(--surface);
-  box-shadow:0 0 0 2px rgba(22,163,74,.2);
-}
-.bot-avatar-lg svg{width:44px;height:44px;display:block}
+.bot-avatar-lg svg{width:42px;height:42px;display:block}
 .kicker-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .kicker{
   font-size:11.5px;
-  letter-spacing:.09em;
+  letter-spacing:.08em;
   font-weight:700;
   color:var(--blue-2);
   text-transform:uppercase;
@@ -380,11 +374,9 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   width:6px;height:6px;
   border-radius:50%;
   background:var(--ok);
-  animation:status-pulse 2s ease-in-out infinite;
 }
-@keyframes status-pulse{0%,100%{opacity:1}50%{opacity:.35}}
 .welcome h2{
-  font-size:24px;
+  font-size:23px;
   font-weight:700;
   letter-spacing:-.02em;
   color:var(--ink);
@@ -393,112 +385,67 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   text-wrap:balance;
 }
 .welcome-desc{
-  margin:0 0 18px;
+  margin:0 0 20px;
   color:var(--muted);
-  font-size:14.8px;
+  font-size:14.6px;
   line-height:1.6;
 }
-
-/* Single clean announcement marquee */
-.ticker-banner{
-  margin-top:0;
-  padding:8px 12px 8px 8px;
-  border-radius:999px;
-  background:linear-gradient(135deg,var(--chip-bg),var(--surface));
-  border:1px solid var(--chip-border);
-  display:flex;
-  align-items:center;
-  gap:14px;
-  overflow:hidden;
-  box-shadow:0 4px 14px rgba(10,93,168,.08);
-}
-[data-theme="dark"] .ticker-banner{
-  background:linear-gradient(135deg,var(--chip-bg),var(--bot-bg));
-  box-shadow:0 4px 16px rgba(0,0,0,.28);
-}
-.ticker-badge{
-  flex:none;
-  display:inline-flex;
-  align-items:center;
-  gap:6px;
-  padding:6px 13px;
-  border-radius:999px;
-  background:linear-gradient(135deg,var(--blue),var(--blue-2));
-  color:#fff;
+.quick-label{
   font-size:11.5px;
   font-weight:700;
-  letter-spacing:.04em;
+  letter-spacing:.06em;
   text-transform:uppercase;
-  white-space:nowrap;
-  box-shadow:0 2px 8px rgba(10,93,168,.24);
+  color:var(--muted);
+  margin:0 0 10px;
 }
-.ticker-badge svg{width:13.5px;height:13.5px;flex:none}
-.ticker-viewport{
-  flex:1;
-  min-width:0;
-  overflow:hidden;
-  position:relative;
+.prompt-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
 }
-.ticker-viewport::before,.ticker-viewport::after{
-  content:"";
-  position:absolute;
-  top:0;bottom:0;
-  width:20px;
-  z-index:2;
-  pointer-events:none;
-}
-.ticker-viewport::before{
-  left:0;
-  background:linear-gradient(90deg,var(--chip-bg) 0%,transparent 100%);
-}
-.ticker-viewport::after{
-  right:0;
-  background:linear-gradient(270deg,var(--surface) 0%,transparent 100%);
-}
-[data-theme="dark"] .ticker-viewport::after{
-  background:linear-gradient(270deg,var(--bot-bg) 0%,transparent 100%);
-}
-.ticker-row{
+.prompt-card{
   display:flex;
-  width:max-content;
-  will-change:transform;
-  transform:translate3d(0,0,0);
-  backface-visibility:hidden;
-  animation:ticker-scroll 30s linear infinite;
+  align-items:flex-start;
+  gap:11px;
+  width:100%;
+  text-align:left;
+  padding:13px 14px;
+  border-radius:14px;
+  border:1px solid var(--line);
+  background:var(--row-alt);
+  color:var(--ink);
 }
-.ticker-track{
-  display:flex;
-  align-items:center;
-  gap:32px;
-  padding-right:32px;
-  white-space:nowrap;
+.prompt-card:hover{
+  border-color:var(--chip-border);
+  background:var(--chip-bg);
+  box-shadow:0 4px 12px rgba(10,93,168,.08);
+  transform:translateY(-1px);
 }
-.ticker-msg{
-  display:inline-block;
-  font-size:14px;
-  font-weight:500;
-  color:var(--chip-ink);
-  line-height:1.4;
-  letter-spacing:-.005em;
-}
-.ticker-msg strong{
-  font-weight:700;
-  color:var(--blue);
-}
-[data-theme="dark"] .ticker-msg strong{
-  color:var(--link);
-}
-.ticker-sep{
-  width:6px;
-  height:6px;
-  border-radius:50%;
-  background:linear-gradient(135deg,var(--blue),#38bdf8);
-  opacity:.75;
+.prompt-card:active{transform:translateY(0)}
+.prompt-ico{
   flex:none;
+  width:34px;
+  height:34px;
+  border-radius:10px;
+  background:var(--surface);
+  border:1px solid var(--line-soft);
+  color:var(--blue);
+  display:grid;
+  place-items:center;
 }
-@keyframes ticker-scroll{
-  0%{transform:translate3d(0,0,0)}
-  100%{transform:translate3d(-50%,0,0)}
+[data-theme="dark"] .prompt-ico{color:var(--link)}
+.prompt-ico svg{width:17px;height:17px;display:block}
+.prompt-body{min-width:0;display:flex;flex-direction:column;gap:2px}
+.prompt-title{
+  font-size:13.8px;
+  font-weight:600;
+  color:var(--ink);
+  line-height:1.35;
+}
+.prompt-sub{
+  font-size:12.4px;
+  color:var(--muted);
+  line-height:1.4;
 }
 
 /* Message rows */
@@ -968,32 +915,29 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   .top-icon{width:33px}
   .lbl-lg{display:none}
   .lbl-sm{display:inline}
+  #themeToggle{display:none}
 
   .more-menu{min-width:220px}
 
   .chat{padding:14px 12px;gap:12px}
-  #themeToggle{display:none}
   .welcome{
-    padding:8px 2px;
+    padding:20px 16px 18px;
     margin:auto 0;
-    background:transparent;
-    border:0;
-    box-shadow:none;
-    border-radius:0;
+    border-radius:18px;
   }
-  .welcome::before{display:none}
-  .welcome-head{gap:11px;margin-bottom:14px}
-  .bot-avatar-lg{width:42px;height:42px;border-radius:12px}
-  .bot-avatar-lg::after{width:10px;height:10px;border-width:2px;right:-2px;bottom:-2px}
+  .welcome-head{gap:12px;margin-bottom:10px}
+  .bot-avatar-lg{width:44px;height:44px;border-radius:13px}
   .bot-avatar-lg svg{width:34px;height:34px}
   .kicker{font-size:10.5px}
-  .welcome h2{font-size:17.5px;line-height:1.28}
-  .welcome-desc{font-size:13.5px;line-height:1.5;margin:0 0 14px}
-
-  .ticker-banner{padding:6px 10px 6px 6px;gap:10px;margin-top:6px}
-  .ticker-badge{padding:4px 10px;font-size:10.5px}
-  .ticker-msg{font-size:13px}
-  .ticker-track{gap:22px;padding-right:22px}
+  .status-pill{font-size:10.5px;padding:1px 7px}
+  .welcome h2{font-size:18px;line-height:1.28}
+  .welcome-desc{font-size:13.4px;line-height:1.5;margin:0 0 14px}
+  .quick-label{font-size:10.5px;margin-bottom:8px}
+  .prompt-grid{grid-template-columns:1fr;gap:8px}
+  .prompt-card{padding:10px 12px;border-radius:12px;gap:10px;align-items:center}
+  .prompt-ico{width:32px;height:32px;border-radius:9px}
+  .prompt-title{font-size:13.5px}
+  .prompt-sub{font-size:12px}
 
   :root{--msg-fs:16px}
   .msg-row{max-width:100%;gap:0}
@@ -1001,14 +945,14 @@ button:disabled{opacity:.52;cursor:not-allowed;transform:none}
   .msg-row .msg-avatar{display:none}
   .msg{padding:12px 14px;font-size:var(--msg-fs);line-height:1.62;border-radius:15px}
   .scroll-btn{right:14px;bottom:72px;width:34px;height:34px}
-.compose{
-  flex:none;
-  padding:10px max(24px,calc((100% - var(--chat-max))/2)) max(14px,env(safe-area-inset-bottom));
-  background:var(--surface);
-  border-top:1px solid var(--line);
-}
+  .compose{
+    flex:none;
+    padding:8px 12px max(10px,env(safe-area-inset-bottom));
+    background:var(--surface);
+    border-top:1px solid var(--line);
+  }
   .bar{padding:4px 5px;gap:5px;border-radius:14px}
-  .bar textarea{font-size:16px;min-height:38px;padding:6px}
+  .bar textarea{font-size:16px;min-height:36px;padding:6px 6px}
   .action{width:36px;height:36px;min-width:36px;min-height:36px;padding:0;border-radius:10px}
   .action .send-lbl{display:none}
   .tool-btn{width:36px;height:36px;min-width:36px;border-radius:10px}
@@ -1029,17 +973,15 @@ html.gs-embed, html.gs-embed body { margin:0; padding:0; height:auto; min-height
 html.gs-embed .shell { position:relative; width:100%; height:580px; max-height:100vh; min-height:0; overflow:hidden; display:flex; flex-direction:column; }
 html.gs-embed .top, html.gs-embed .compose { flex:0 0 auto; }
 html.gs-embed .layout, html.gs-embed .main, html.gs-embed .panel { min-height:0; min-width:0; }
-html.gs-embed .chat { flex:1 1 0; min-height:0; overflow-y:auto; scroll-behavior:auto; padding:12px 16px; }
-html.gs-embed .welcome { margin:8px auto; flex-shrink:0; padding:16px 20px; }
-html.gs-embed .welcome-desc { margin-bottom:10px; }
-html.gs-embed .ticker-banner { padding:7px 12px; }
+html.gs-embed .chat { flex:1 1 0; min-height:0; overflow-y:auto; scroll-behavior:auto; padding:14px 16px; }
+html.gs-embed .welcome { margin:auto; flex-shrink:0; padding:22px 24px 20px; }
+html.gs-embed .welcome-desc { margin-bottom:14px; }
 html.gs-embed .modal-backdrop { position:absolute; inset:0; overflow-y:auto; }
 html.gs-embed .toast { position:absolute; }
 @media(max-width:800px){
  html.gs-embed .shell { height:560px; }
  html.gs-embed .chat { padding:10px 12px; }
- html.gs-embed .welcome { margin:4px 0; padding:6px 2px; }
- html.gs-embed .ticker-banner { padding:6px 10px; }
+ html.gs-embed .welcome { margin:auto 0; padding:16px 14px 14px; }
  html.gs-embed .bar textarea { font-size:16px; }
 }
 </style>
@@ -1155,27 +1097,45 @@ html.gs-embed .toast { position:absolute; }
                 <h2>Xin chào, bạn cần hỗ trợ gì?</h2>
               </div>
             </div>
-            <div class="ticker-banner" role="region" aria-label="Giới thiệu ứng dụng tư vấn sinh viên HITC">
-              <span class="ticker-badge">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-                Giới thiệu
-              </span>
-              <div class="ticker-viewport">
-                <div class="ticker-row">
-                  <div class="ticker-track">
-                    <span class="ticker-msg">Ứng dụng tư vấn dành cho học sinh, sinh viên về <strong>thông tin ngành nghề</strong>, <strong>nhà trường</strong> và các <strong>quy chế, quy định</strong> học vụ HITC</span>
-                    <span class="ticker-sep" aria-hidden="true"></span>
-                    <span class="ticker-msg">Giải đáp nhanh chóng về <strong>tuyển sinh</strong>, <strong>học bổng</strong>, <strong>học phí</strong>, <strong>bảo lưu</strong> và <strong>tốt nghiệp</strong></span>
-                    <span class="ticker-sep" aria-hidden="true"></span>
-                  </div>
-                  <div class="ticker-track" aria-hidden="true">
-                    <span class="ticker-msg">Ứng dụng tư vấn dành cho học sinh, sinh viên về <strong>thông tin ngành nghề</strong>, <strong>nhà trường</strong> và các <strong>quy chế, quy định</strong> học vụ HITC</span>
-                    <span class="ticker-sep" aria-hidden="true"></span>
-                    <span class="ticker-msg">Giải đáp nhanh chóng về <strong>tuyển sinh</strong>, <strong>học bổng</strong>, <strong>học phí</strong>, <strong>bảo lưu</strong> và <strong>tốt nghiệp</strong></span>
-                    <span class="ticker-sep" aria-hidden="true"></span>
-                  </div>
-                </div>
-              </div>
+            <p class="welcome-desc">Giải đáp nhanh thông tin ngành học, tuyển sinh, học phí, học bổng, bảo lưu và các quy chế học vụ HITC.</p>
+            <p class="quick-label">Câu hỏi thường gặp</p>
+            <div class="prompt-grid" role="list">
+              <button type="button" class="prompt-card" data-prompt="Cho mình hỏi thông tin các ngành đào tạo và điều kiện tuyển sinh tại HITC?" role="listitem">
+                <span class="prompt-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                </span>
+                <span class="prompt-body">
+                  <span class="prompt-title">Tuyển sinh &amp; ngành học</span>
+                  <span class="prompt-sub">Các ngành đào tạo, xét tuyển</span>
+                </span>
+              </button>
+              <button type="button" class="prompt-card" data-prompt="Điều kiện xét học bổng khuyến khích học tập và miễn giảm học phí tại HITC là gì?" role="listitem">
+                <span class="prompt-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+                </span>
+                <span class="prompt-body">
+                  <span class="prompt-title">Học bổng &amp; miễn giảm</span>
+                  <span class="prompt-sub">Điều kiện, mức xét học bổng</span>
+                </span>
+              </button>
+              <button type="button" class="prompt-card" data-prompt="Quy định đóng học phí và thủ tục bảo lưu kết quả học tập tại HITC như thế nào?" role="listitem">
+                <span class="prompt-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+                </span>
+                <span class="prompt-body">
+                  <span class="prompt-title">Học phí &amp; bảo lưu</span>
+                  <span class="prompt-sub">Thời hạn nộp, thủ tục bảo lưu</span>
+                </span>
+              </button>
+              <button type="button" class="prompt-card" data-prompt="Điều kiện xét tốt nghiệp và chuẩn đầu ra đối với sinh viên HITC gồm những gì?" role="listitem">
+                <span class="prompt-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15l2 2 4-4"/></svg>
+                </span>
+                <span class="prompt-body">
+                  <span class="prompt-title">Điều kiện tốt nghiệp</span>
+                  <span class="prompt-sub">Chuẩn đầu ra, hồ sơ xét</span>
+                </span>
+              </button>
             </div>
           </div>
         </div>
@@ -1358,7 +1318,7 @@ try{
 function applyFontScale(){
   const isMobile=window.matchMedia("(max-width:800px)").matches;
   const base=isMobile?16:15.5;
-  question.placeholder=isMobile?"Hỏi hoặc đính kèm tệp…":"Nhập câu hỏi hoặc đính kèm tài liệu (ảnh, PDF, TXT)…";
+  question.placeholder=isMobile?"Nhập câu hỏi…":"Nhập câu hỏi hoặc đính kèm tài liệu (ảnh, PDF, TXT)…";
   const px=(base*fontScale/100).toFixed(1)+"px";
   document.documentElement.style.setProperty("--msg-fs",px);
   const fv=$("fontVal");
@@ -2209,6 +2169,12 @@ async function send(presetText,opts={}){
   }
 }
 
+document.querySelectorAll(".prompt-card").forEach(btn=>{
+  btn.onclick=()=>{
+    const p=btn.dataset.prompt;
+    if(p&&!busy)send(p);
+  };
+});
 $("send").onclick=()=>send();
 question.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing){e.preventDefault();if(!busy)send();}});
 question.addEventListener("input",resizeQuestion);
