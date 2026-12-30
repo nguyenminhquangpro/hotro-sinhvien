@@ -1,5 +1,5 @@
 # CSDL TƯ VẤN SINH VIÊN - TRƯỜNG CĐ CÔNG THƯƠNG TP.HCM (HITC)
-# Nguồn: Quy chế nhà trường, QĐ 3707, 76, 330, 924, 925, 1050, 1136; NĐ 238/2025/NĐ-CP; TT 77/2026 & TT 117/2026/TT-BGDĐT.
+# Nguồn: Quy chế nhà trường, QĐ 3707, 76, 330, 924, 925, 1050, 1136, 1100, 1101; NĐ 238/2025/NĐ-CP; TT 77/2026, 79/2026 & TT 117/2026/TT-BGDĐT.
 # LƯU Ý CHO AI: HITC CHỈ đào tạo trình độ CAO ĐẲNG (29 ngành chính quy). 
 
 ---
@@ -213,18 +213,28 @@ Từ khóa: điểm rèn luyện, đrl, 925, cộng điểm, trừ điểm, xế
   + IV. Trách nhiệm công dân (max 15đ): Tổ chức/viết/tuyên truyền PL: 3đ/lần (hỗ trợ 2đ). Khen thưởng HĐ XH: Trường/xã/phường(6đ), Tỉnh/TP(7đ), TW(8đ).
   + V. Cán bộ lớp, đoàn thể & thành tích (max 20đ): Cán bộ lớp/Đoàn/Hội (max 4đ); Hỗ trợ tích cực HĐ Khoa/Trường (<=5đ); Xếp loại Đoàn viên: XS(3đ), Tốt(2đ), HT(1đ); Khen thưởng NCKH/khởi nghiệp/sáng kiến: Trường(8đ), Tỉnh/TP(9đ), TW/Bộ(10đ).
 
----
-## KHỐI 8: QUY CHẾ ĐÀO TẠO TÍN CHỈ (QĐ 1136, K2025+), TỐT NGHIỆP & CỔNG SV
-Từ khóa: quy chế đào tạo, 1136, tiết học, tính điểm, gpa, thi lại, học lại, cảnh báo học tập, buộc thôi học, xét tốt nghiệp, cổng thông tin sinh viên, sinhvien.hitu.edu.vn, đóng học phí online.
-- Thời gian tối đa (không tính bảo lưu): 1.5x (CT 2-3 năm), 2x (CT 1-<2 năm). Giờ học: Sáng T1-5 (07h30-11h30, nghỉ 15p sau T3); Chiều T6-10 (12h30-16h30, nghỉ 15p sau T7); Tối T11-15 (17h00-20h45).
-- Chuyển ngành: Trong HK1. Học 2 CT: Xong HK1 (1-2 năm) / HK2 (>2 năm), ĐTB Khá+, không kỷ luật. Không chuyển trường ở HK cuối.
-- Đăng ký & Rút môn: 2/3 đến 3/2 TB HK (HK phụ không giới hạn tối thiểu). Rút sau 2 tuần đầu HK chính (1 tuần HK phụ), tối đa 30%.
-- Kiểm tra & Thi: TX (HS1, <=30p, 1 bài/TC), ĐK (HS2, 45-60p, >=1 bài/môn) - KHÔNG bảo lưu/phúc khảo. Dự thi: học >=80% thời lượng. Báo lịch trước 2 tuần (HK chính)/1 tuần (HK hè). Vắng không phép = 0đ. Công bố: vấn đáp/TH ngay, còn lại <=10 ngày làm việc.
-- Công thức: Điểm HP = 0.4*TBKT + 0.6*Thi (Đạt >=5.0). TBC = Tổng(a_i*n_i)/Tổng(n_i) (làm tròn 2 số). GDTC & GDQP-AN là môn điều kiện (không tính TBC, bắt buộc đạt). Học bổng/khen thưởng tính thi lần 1; cảnh báo/buộc thôi học tính lần cao nhất. Học lại không bảo lưu điểm cũ.
-- Xếp loại: XS (9.0-10), Giỏi (8.0-8.99), Khá (7.0-7.99), TB (5.0-6.99), Yếu (<5.0). Hạ 1 mức (từ Giỏi+): bị cảnh cáo (trừ Đ17.2) hoặc nợ >=1 môn (XS) / >=2 môn (Giỏi); Tốt nghiệp thêm ĐK học lại >10% CTĐT.
-- Cảnh báo & Buộc thôi học: Cảnh báo khi nợ >50% KL ĐK hoặc TBC <3.0 (HK1)/<3.75 (HK sau). Buộc thôi học: cảnh báo >2 lần, hết quỹ thời gian, kỷ luật.
-- Kỷ luật thi (Đ17): Thi hộ/nhờ thi hộ (L1 đình chỉ 1 năm, L2 buộc thôi học); Khiển trách (-25%); Cảnh cáo (-50%); Đình chỉ (0đ).
-- Tốt nghiệp: Nộp tại VP Khoa (Đơn xét TN + công chứng CC AV, TH, CCCD). Đủ môn/TC (không môn <5), TBC >=5.0, chuẩn đầu ra, đủ HP/hồ sơ, trả giáo trình. Trao bằng <=30 ngày. Danh hiệu: Kỹ sư TH (CNTT, CNKT, KT, SX&CB, DV vận tải) hoặc Cử nhân TH.
+## KHỐI 8: QUY CHẾ ĐÀO TẠO TÍN CHỈ (QĐ 1100 [K2026+] & QĐ 1136 [K2025]), TỐT NGHIỆP & CỔNG SV
+Từ khóa: quy chế đào tạo, 1100, 1136, 534, tiết học, tính điểm, gpa, thang điểm 4, học lại, thi lại, cảnh báo học tập, buộc thôi học, xét tốt nghiệp, học trực tuyến, cổng thông tin sinh viên, sinhvien.hitu.edu.vn, đóng học phí online.
+* Quy tắc AI: Hỏi khóa SV nếu chưa rõ. Áp dụng: K2026+ (QĐ 1100, hiệu lực 28/12/2026) | K2025 (QĐ 1136) | K2024- (QĐ 534).
+
+[QUY CHẾ MỚI - QĐ 1100/QĐ-CĐCT (Áp dụng K2026+)]
+- Thời gian: Kế hoạch 2,5 năm (5 HK chính, tối thiểu 90 TC). Tối đa: 2,0x thời gian kế hoạch (K2026+ nới từ 1,5x lên 2,0x). Học từ 06h-22h (cả T7, CN); <=8h/ngày, 40h/tuần. 1 giờ LT = 45p; TH = 60p. 1 năm 2 HK chính (>=35 tuần).
+- Chuyển ngành, 2 CT, Chuyển trường: Chuyển ngành trong HK1 (tính lại TG tối đa từ ngành mới). Học 2 CT: Xong HK2 (>2 năm), TB Khá+, không kỷ luật. Bảo lưu: tối đa 5 năm (không tính vào TG đào tạo; hết hạn không làm đơn học lại -> buộc thôi học). Không chuyển trường HK cuối.
+- Kiểm tra & Thi: >=1 bài TX (HS1, <=30p) & >=1 bài ĐK (HS2, 45-60p) - KHÔNG bảo lưu/phúc khảo điểm TBKT. Dự thi: học >=80% thời lượng + TBKT >=5,0. Báo lịch thi trước >=4 tuần, DS thi trước >=3 ngày làm việc. Tự luận/TN: 60-120p. Vắng không phép = 0đ. Công bố điểm: vấn đáp/TH ngay, còn lại <=10 ngày làm việc.
+- Tính điểm & Quy đổi: Điểm môn = 0,4*TBKT + 0,6*Thi. Đạt khi Điểm môn >=5,0 VÀ Thi >=1,0. GDTC, GDQP-AN & môn nhận xét là môn điều kiện (không tính TBC). HB/khen thưởng tính thi lần 1; cảnh báo/buộc thôi học tính lần cao nhất.
+  + Thang 10 -> Chữ -> Hệ 4: A (8,5-10 | 4) | B (7,0-<8,5 | 3) | C (5,5-<7,0 | 2) | D (5,0-<5,5 | 1) | F (<5,0 | 0).
+  + Xếp loại (Hệ 10 | Hệ 4): XS (9,0-10 | 3,50-4,00) | Giỏi (8,0-<9,0 | 3,00-3,49) | Khá (7,0-<8,0 | 2,50-2,99) | TB (5,0-<7,0 | 2,00-2,49) | Yếu (<5,0 | <2,00).
+  + Hạ 1 bậc (từ Giỏi+): bị cảnh cáo+, hoặc nợ >=1 môn (XS) / >=2 môn (Giỏi); Tốt nghiệp thêm ĐK học lại >10% tổng TC.
+- Cảnh báo & Buộc thôi học: Cảnh báo khi nợ >50% KL ĐK hoặc ĐK <2/3 KL TB HK. Buộc thôi học: TB HK = 0; không ĐK học phần (trừ bảo lưu/chờ TN); cảnh báo 2 lần; hết TG tối đa; kỷ luật; hết hạn bảo lưu không học lại.
+- Kỷ luật thi (Đ22): Thi hộ/nhờ thi hộ (L1 đình chỉ 1 năm, L2 buộc thôi học). Khiển trách (-25%). Cảnh cáo (-50%). Đình chỉ (0đ - gồm cả dùng thiết bị điện tử, AI trái phép).
+- Dạy học online: Tối đa 70% (LT chuyên ngành/môn chung), 30% (TH), 50% (TH nhóm CNTT, Kế toán, Tài chính-NH). KHÔNG online: GDQP-AN, TH ngành an toàn nghiêm ngặt. Thực tập TN có HĐ đánh giá (>=50% DN).
+- Tốt nghiệp: Xét >=2 đợt/năm. Tích lũy đủ TC, TB >=5,0, thực tập TN Đạt, đủ môn ĐK & chuẩn đầu ra, không đang bị đình chỉ. Đóng học phí, hồ sơ theo hướng dẫn.
+
+[QUY CHẾ CŨ - QĐ 1136/QĐ-CĐCT (Áp dụng K2025)]
+- Thời gian tối đa: 1,5x (CT 2-3 năm), 2x (CT 1-<2 năm). Giờ học: Sáng T1-5 (07h30-11h30, nghỉ 15p sau T3); Chiều T6-10 (12h30-16h30, nghỉ 15p sau T7); Tối T11-15 (17h00-20h45).
+- Đăng ký & Rút môn: 2/3 đến 3/2 TB HK. Rút sau 2 tuần đầu HK chính (1 tuần HK phụ), tối đa 30%.
+- Điểm đạt: >=5,0. Cảnh báo: nợ >50% KL ĐK hoặc TBC <3,0 (HK1)/<3,75 (HK sau). Buộc thôi học: cảnh báo >2 lần, hết quỹ TG, kỷ luật.
+- Xét TN (chung): Nộp VP Khoa (Đơn + công chứng CC AV, TH, CCCD). Trao bằng <=30 ngày. Danh hiệu: Kỹ sư TH / Cử nhân TH.
 - Cổng SV (https://sinhvien.hitu.edu.vn/): Đăng nhập MSSV -> Xem điểm, Lịch học/thi (học online bấm "Tham gia" để điểm danh; thi online không dùng ẩn danh), Chương trình khung (* không tính TBC), ĐK/hủy HP, Tra cứu & Đóng HP online (ATM nội địa/QR).
 
 ---
@@ -255,3 +265,24 @@ Từ khóa: liên thông đại học, văn bằng 2, vừa làm vừa học, đ
 - OU (Từ xa): QTKD, KDQT, MKT, KT, Logistics & QLCCU, TC-NH, NNA, CNTT, Du lịch.
 - UFM (VLVH & ĐTTX): QTKD, KT, TC-NH.
 - Liên hệ: Hotline 0902668827 | Email: smac@hitc.edu.vn | Zalo: https://zalo.me/tslienthonghitc | Web: https://dttx.hitu.edu.vn/ | FB: https://www.facebook.com/TuyenSinhLienThong.CongThuong/
+
+---
+## KHỐI 12: MIỄN THI ĐẦU VÀO & MIỄN HỌC TIẾNG ANH CHUNG (QĐ 1101/QĐ-CĐCT, K50 / 2026-2027+)
+Từ khóa: miễn tiếng anh, miễn học tiếng anh, miễn thi phân loại, tiếng anh 1, tiếng anh 2, tađv, ta1-b1, ta2-b1, quy đổi điểm tiếng anh, qđ 1101.
+- Áp dụng: SV CĐ chính quy từ K50 (2026-2027)+. KHÔNG áp dụng ngành Ngôn ngữ Anh.
+- Nội dung miễn: Thi phân loại TA đầu vào (TAĐV) | Tiếng Anh 1 - B1 (TA1-B1) | Tiếng Anh 2 - B1 (TA2-B1).
+- Điều kiện: Chứng chỉ hợp lệ bậc >=3/6 (B1), hạn <=24 tháng tính đến ngày nộp (bằng ĐH Ngôn ngữ Anh không giới hạn). KHÔNG nhận giấy báo điểm/phiếu điểm.
+- Giá trị điểm quy đổi: Tính tích lũy & xét tốt nghiệp; KHÔNG dùng xét học bổng KKHT/thi đua khen thưởng.
+- Nộp hồ sơ: P.QLĐT (Tầng trệt khu A) | TAĐV: trước kỳ thi phân loại; TA1/TA2: trong 2 tuần đầu HK dạy TA1-B1. Gồm: Đơn (mẫu PL2) + bản sao chứng chỉ + bản chính đối chiếu.
+- Bảng quy đổi điểm (Áp dụng đồng nhất cho TAĐV, TA1-B1, TA2-B1):
+  + Bằng cử nhân NNA: 10đ.
+  + VSTEP / IELTS: >=6.5 (10đ) | 6.0 (9đ) | 5.5 (8đ) | 5.0 (7đ) | 4.5 (6đ) | 4.0 (5đ).
+  + Cambridge PET / Linguaskill: >=159 (10đ) | 154-158 (9đ) | 149-153 (8đ) | 146-148 (7đ) | 143-145 (6đ) | 140-142 (5đ).
+  + TOEIC 4KN (đk S/W >=120/KN): R/L >=550 (10đ) | 530-549 (9đ) | 510-529 (8đ) | 490-509 (7đ) | 470-489 (6đ) | 450-469 (5đ).
+  + TOEFL ITP: >=499 (10đ) | 490-498 (9đ) | 480-489 (8đ) | 470-479 (7đ) | 461-469 (6đ) | 450-460 (5đ).
+  + TOEFL iBT: >=71 (10đ) | 68-70 (9đ) | 62-67 (8đ) | 56-61 (7đ) | 50-55 (6đ) | 44-49 (5đ).
+  + PTE Academic / VEPT: >=66 (10đ) | 61-65 (9đ) | 56-60 (8đ) | 51-55 (7đ) | 47-50 (6đ) | 43-46 (5đ).
+  + PEIC: >=70 (10đ) | 66-69 (9đ) | 62-65 (8đ) | 58-61 (7đ) | 54-57 (6đ) | 50-53 (5đ).
+  + Aptis ESOL: >=150 (10đ) | 142-149 (9đ) | 134-141 (8đ) | 126-133 (7đ) | 118-125 (6đ) | 110-117 (5đ).
+  + LANGUAGECERT Intl ESOL (L/R/W & S): >=150 & >=50 (10đ) | 133-149 & 46-49 (9đ) | 117-132 & 40-45 (8đ) | 101-116 & 35-39 (7đ) | 88-100 & 30-34 (6đ) | 75-87 & 25-29 (5đ).
+  + LANGUAGECERT Academic: >=59 (10đ) | 56-58 (9đ) | 52-55 (8đ) | 48-51 (7đ) | 44-47 (6đ) | 40-43 (5đ).
