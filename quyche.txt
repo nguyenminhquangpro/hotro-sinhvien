@@ -62,8 +62,7 @@ Từ khóa: miễn giảm học phí, chính sách học phí, nghị định 23
 ---
 ## KHỐI 4: DANH MỤC 29 NGÀNH CĐ, MÃ NGÀNH, ƯU ĐÃI HỌC PHÍ & TƯ VẤN NGHỀ NGHIỆP (QĐ 1050 & TT 117/2026)
 Từ khóa: 29 ngành, mã ngành, ngành nào giảm học phí, ngành nào miễn học phí, học gì, ra làm gì, việc làm, tuyensinh.hitc.edu.vn.
-Trang chủ TS: https://tuyensinh.hitc.edu.vn/ | Khối ngành: https://tuyensinh.hitc.edu.vn/khoi-nganh
-Cấu trúc mã ngành CĐ: 06 chữ số (2 đầu: lĩnh vực; 2 giữa: nhóm ngành; 2 cuối: ngành/nghề).
+Trang chủ TS: https://tuyensinh.hitc.edu.vn/ | Khối ngành: https://tuyensinh.hitc.edu.vn/khoi-nganh.
 
 * Quy tắc AI (BẮT BUỘC):
   1. Khớp từ khóa ngành: Khi người dùng hỏi tên 1 ngành cụ thể (dù viết tắt hay không dấu), CHỈ xuất duy nhất thông tin của ngành đó. KHÔNG liệt kê các ngành khác, KHÔNG gợi ý liên thông (Khối 11) nếu người dùng không hỏi "liên thông".
